@@ -1,0 +1,38 @@
+name: Täglicher Politik-Feed Refresh
+
+on:
+  schedule:
+    # Jeden Tag um 05:00 UTC (06:00 MEZ / 07:00 MESZ)
+    - cron: '0 5 * * *'
+  workflow_dispatch: # Ermöglicht jederzeit ein manuelles Update über GitHub Actions
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-feed:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Aktuelle Quellen (Tagesschau, Bundestag, Bundesrat, Bundesregierung) abrufen
+        run: node scripts/update-live-feed.mjs
+
+      - name: Änderungen committen und pushen (triggert GitHub Pages Refresh)
+        run: |
+          if git diff --quiet data/live_feed.json; then
+            echo "Keine neuen Änderungen im Live-Feed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live_feed.json
+          git commit -m "chore(feed): tägliches Politik-Update ($(date +'%Y-%m-%d'))"
+          git push

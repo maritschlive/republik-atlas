@@ -21,9 +21,11 @@ const appState = {
   mode: 'party', // 'party' | 'govType' | 'bundesrat' | 'election'
   partyFilter: null,
   projected: null,
-  // Aktuelles view filters
-  aktuellesPeriod: 'all', // 'all' | 'dec' | 'nov'
+  // Aktuelles view filters & live feed data
+  aktuellesMode: 'all', // 'all' | 'live' | 'curated'
   aktuellesScope: 'ALL', // 'ALL' | 'BUND' | 'STATES'
+  aktuellesOrigin: 'ALL', // 'ALL' | 'tagesschau' | 'bundestag' | 'bundesrat' | 'bundesregierung'
+  liveFeed: null,
   // Decisions view filters
   decisionSearch: '',
   decisionScope: 'ALL', // 'ALL' | 'BUND' | 'STATES'
@@ -54,9 +56,12 @@ const navAktuellesCount = document.getElementById('nav-aktuelles-count');
 const navDecisionsCount = document.getElementById('nav-decisions-count');
 const navPartiesCount = document.getElementById('nav-parties-count');
 
+const headerDateLabel = document.getElementById('header-date-label');
+const aktuellesUpdatedLabel = document.getElementById('aktuelles-updated-label');
+const aktuellesSourceChips = document.getElementById('aktuelles-source-chips');
 const aktuellesFeedEl = document.getElementById('aktuelles-feed');
 const upcomingListEl = document.getElementById('upcoming-list');
-const aktPeriodBtns = document.querySelectorAll('.akt-period-btn');
+const aktModeBtns = document.querySelectorAll('.akt-mode-btn');
 const aktScopeBtns = document.querySelectorAll('.akt-scope-btn');
 
 const decisionsSearchInput = document.getElementById('decisions-search');
@@ -748,11 +753,59 @@ function renderUpcomingSidebar() {
   ).join('');
 }
 
+function renderAktuellesSourceChips() {
+  const liveItems = appState.liveFeed?.items || [];
+  const statuses = appState.liveFeed?.sourcesStatus || [];
+
+  if (!statuses.length) {
+    aktuellesSourceChips.innerHTML = '';
+    return;
+  }
+
+  const chips = [
+    `<button type="button" class="filter-chip ${appState.aktuellesOrigin === 'ALL' ? 'active' : ''}" data-origin="ALL">Alle Quellen (${liveItems.length})</button>`,
+    ...statuses
+      .filter((s) => s.ok && s.count > 0)
+      .map(
+        (s) => `
+        <button type="button" class="filter-chip ${appState.aktuellesOrigin === s.key ? 'active' : ''}" data-origin="${s.key}">
+          ${s.label} (${s.count})
+        </button>
+      `
+      ),
+  ];
+
+  aktuellesSourceChips.innerHTML = chips.join('');
+}
+
+function getCombinedAktuellesItems() {
+  const liveItems = (appState.liveFeed?.items || []).map((item) => ({
+    ...item,
+    isLive: true,
+  }));
+  const curatedItems = AKTUELLES_ITEMS.map((item) => ({
+    ...item,
+    isLive: false,
+    origin: 'curated',
+  }));
+
+  if (appState.aktuellesMode === 'live') return liveItems;
+  if (appState.aktuellesMode === 'curated') return curatedItems;
+
+  // 'all': Keep featured editorial highlight on top, followed by live feed, then remaining curated highlights
+  const featured = curatedItems.filter((i) => i.featured);
+  const restCurated = curatedItems.filter((i) => !i.featured);
+  return [...featured, ...liveItems, ...restCurated];
+}
+
 function renderAktuellesView() {
-  const filtered = AKTUELLES_ITEMS.filter((item) => {
-    if (appState.aktuellesPeriod !== 'all' && item.period !== appState.aktuellesPeriod) return false;
+  renderAktuellesSourceChips();
+
+  const pool = getCombinedAktuellesItems();
+  const filtered = pool.filter((item) => {
     if (appState.aktuellesScope === 'BUND' && item.scope !== 'BUND') return false;
     if (appState.aktuellesScope === 'STATES' && item.scope === 'BUND') return false;
+    if (appState.aktuellesOrigin !== 'ALL' && item.origin !== appState.aktuellesOrigin) return false;
     return true;
   });
 
@@ -792,6 +845,14 @@ function renderAktuellesView() {
         `;
       }
 
+      const impactHtml = item.impact
+        ? `<p class="akt-impact"><strong>Einordnung:</strong> ${item.impact}</p>`
+        : '';
+
+      const statusBadge = item.isLive
+        ? `<span class="live-origin-pill">Auto-Feed</span>`
+        : `<span class="status-pill ${getStatusClass(item.status)}">${item.status}</span>`;
+
       const sourcesHtml = item.sources
         .map(
           (s) =>
@@ -808,18 +869,18 @@ function renderAktuellesView() {
       )}</button>
             <span class="akt-institution">${item.institution}</span>
             <span class="cat-pill" style="margin-left:auto;">${item.category}</span>
-            <span class="status-pill ${getStatusClass(item.status)}">${item.status}</span>
+            ${statusBadge}
           </div>
 
           <h3 class="akt-title">${item.title}</h3>
           <p class="decision-summary">${item.summary}</p>
           ${voteHtml}
-          <p class="akt-impact"><strong>Einordnung:</strong> ${item.impact}</p>
+          ${impactHtml}
 
           <div class="akt-sources-bar">
-            <div class="coalition-chips">${item.parties.map(renderPartyPillButton).join('')}</div>
+            <div class="coalition-chips">${(item.parties || []).map(renderPartyPillButton).join('')}</div>
             <div class="sources-chips">
-              <span class="sources-label">Quellen:</span>
+              <span class="sources-label">Quelle:</span>
               ${sourcesHtml}
             </div>
           </div>
@@ -1204,11 +1265,14 @@ function wireEvents() {
   });
 
   // Aktuelles Filters
-  aktPeriodBtns.forEach((btn) => {
+  aktModeBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
-      appState.aktuellesPeriod = btn.dataset.period;
-      aktPeriodBtns.forEach((b) =>
-        b.classList.toggle('active', b.dataset.period === appState.aktuellesPeriod)
+      appState.aktuellesMode = btn.dataset.amode;
+      if (appState.aktuellesMode === 'curated') {
+        appState.aktuellesOrigin = 'ALL';
+      }
+      aktModeBtns.forEach((b) =>
+        b.classList.toggle('active', b.dataset.amode === appState.aktuellesMode)
       );
       renderAktuellesView();
     });
@@ -1222,6 +1286,17 @@ function wireEvents() {
       );
       renderAktuellesView();
     });
+  });
+
+  aktuellesSourceChips.addEventListener('click', (e) => {
+    const btn = e.target.closest('.filter-chip');
+    if (!btn) return;
+    appState.aktuellesOrigin = btn.dataset.origin;
+    if (appState.aktuellesOrigin !== 'ALL' && appState.aktuellesMode === 'curated') {
+      appState.aktuellesMode = 'live';
+      aktModeBtns.forEach((b) => b.classList.toggle('active', b.dataset.amode === 'live'));
+    }
+    renderAktuellesView();
   });
 
   // Inspector Tabs (Overview / State Decisions)
@@ -1289,6 +1364,33 @@ function wireEvents() {
   });
 }
 
+async function loadLiveFeed() {
+  try {
+    const res = await fetch(`data/live_feed.json?v=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (!data || !Array.isArray(data.items)) return;
+
+    appState.liveFeed = data;
+    const totalCount = data.items.length + AKTUELLES_ITEMS.length;
+    navAktuellesCount.textContent = String(totalCount);
+
+    if (data.updatedAtLabel) {
+      aktuellesUpdatedLabel.textContent = `Automatischer Quellen-Feed · Zuletzt aktualisiert: ${data.updatedAtLabel}`;
+      const shortDate = data.updatedAtLabel.split(',')[0];
+      if (headerDateLabel && shortDate) {
+        headerDateLabel.textContent = shortDate;
+      }
+    }
+
+    if (appState.activeView === 'aktuelles') {
+      renderAktuellesView();
+    }
+  } catch {
+    // Graceful fallback: curated AKTUELLES_ITEMS remain visible
+  }
+}
+
 async function init() {
   navAktuellesCount.textContent = String(AKTUELLES_ITEMS.length);
   navDecisionsCount.textContent = String(DECISIONS.length);
@@ -1300,6 +1402,8 @@ async function init() {
   wireEvents();
   renderLegend();
   renderInspector(STATES[appState.selectedId]);
+
+  loadLiveFeed();
 
   try {
     const res = await fetch('data/germany_states.geo.json');

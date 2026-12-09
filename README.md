@@ -21,7 +21,7 @@ python3 -m http.server 8123
 
 Anschließend im Browser öffnen: `http://127.0.0.1:8123/`
 
-## Veröffentlichung auf GitHub Pages
+## Veröffentlichung & tägliches Auto-Update auf GitHub Pages
 
 1. Neues öffentliches Repository **`republik-atlas`** auf GitHub anlegen.
 2. Dieses lokale Repository verbinden und pushen:
@@ -30,6 +30,8 @@ Anschließend im Browser öffnen: `http://127.0.0.1:8123/`
    git push -u origin main
    ```
 3. In den Repository-Einstellungen unter **Settings → Pages** als Quelle **Deploy from a branch** (`main`, `/ (root)`) auswählen und speichern.
+4. **Automatischer täglicher Refresh:** Der Workflow `.github/workflows/daily-refresh.yml` läuft automatisch **jeden Tag um 06:00 Uhr MEZ** (und lässt sich jederzeit unter **Actions → Täglicher Politik-Feed Refresh → Run workflow** manuell starten). Er ruft die offiziellen Feeds von Tagesschau-API, Bundestag, Bundesrat und Bundesregierung ab, aktualisiert `data/live_feed.json` und triggert so automatisch einen Refresh von GitHub Pages.
+   *(Hinweis: Unter **Settings → Actions → General → Workflow permissions** sollte „Read and write permissions“ aktiv sein – im Workflow ist `contents: write` bereits konfiguriert.)*
 
 ## Quellen & Bildnachweise
 

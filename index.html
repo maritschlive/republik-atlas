@@ -18,7 +18,7 @@
       <header class="top-hud">
         <div class="brand">
           <h1>Republik-Atlas</h1>
-          <span class="date-pill"><span class="date-dot"></span> Dez 2026</span>
+          <span class="date-pill"><span class="date-dot"></span> <span id="header-date-label">Dez 2026</span></span>
         </div>
 
         <!-- VIEW SWITCHER -->
@@ -87,28 +87,32 @@
         </aside>
       </main>
 
-      <!-- VIEW 1B: AKTUELLES (LATEST DECISIONS TIMELINE + SOURCES) -->
+      <!-- VIEW 1B: AKTUELLES (LATEST DECISIONS TIMELINE + AUTO LIVE FEED) -->
       <section id="view-aktuelles" class="aktuelles-view hidden" aria-label="Aktuelle politische Entscheidungen">
         <div class="aktuelles-main">
           <div class="aktuelles-header-card">
-            <div>
-              <div class="section-label">Tagesaktuelle Übersicht · Stand 9. Dezember 2026</div>
-              <h2 class="view-title" style="margin-top:3px;">Aktuelle Entscheidungen & Abstimmungen</h2>
-              <p class="view-subtitle">Die jüngsten Beschlüsse aus Bundestag, Bundesrat, Bundeskabinett und Ländern mit direkten Quellenverweisen</p>
+            <div class="aktuelles-header-row">
+              <div>
+                <div id="aktuelles-updated-label" class="section-label">Tagesaktuelle Übersicht · Stand Dez 2026</div>
+                <h2 class="view-title" style="margin-top:3px;">Aktuelle Entscheidungen & Meldungen</h2>
+                <p class="view-subtitle">Täglich automatisch aktualisiert über Bundestag, Bundesrat, Bundesregierung & Tagesschau-API</p>
+              </div>
+
+              <div class="decisions-controls">
+                <div class="scope-segmented" role="group" aria-label="Ansicht wählen">
+                  <button class="akt-mode-btn active" data-amode="all" type="button">Alle</button>
+                  <button class="akt-mode-btn" data-amode="live" type="button">Live-Feed</button>
+                  <button class="akt-mode-btn" data-amode="curated" type="button">Schwerpunkte</button>
+                </div>
+                <div class="scope-segmented" role="group" aria-label="Ebene filtern">
+                  <button class="akt-scope-btn active" data-ascope="ALL" type="button">Alle</button>
+                  <button class="akt-scope-btn" data-ascope="BUND" type="button">Bund</button>
+                  <button class="akt-scope-btn" data-ascope="STATES" type="button">Länder</button>
+                </div>
+              </div>
             </div>
 
-            <div class="decisions-controls">
-              <div class="scope-segmented" role="group" aria-label="Zeitraum filtern">
-                <button class="akt-period-btn active" data-period="all" type="button">Alle</button>
-                <button class="akt-period-btn" data-period="dec" type="button">Dez 2026</button>
-                <button class="akt-period-btn" data-period="nov" type="button">Nov 2026</button>
-              </div>
-              <div class="scope-segmented" role="group" aria-label="Ebene filtern">
-                <button class="akt-scope-btn active" data-ascope="ALL" type="button">Alle</button>
-                <button class="akt-scope-btn" data-ascope="BUND" type="button">Bund</button>
-                <button class="akt-scope-btn" data-ascope="STATES" type="button">Länder</button>
-              </div>
-            </div>
+            <div id="aktuelles-source-chips" class="chip-row" aria-label="Nach Quelle filtern"></div>
           </div>
 
           <div id="aktuelles-feed" class="aktuelles-feed"></div>

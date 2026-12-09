@@ -1731,13 +1731,19 @@ svg *:focus {
   padding: 16px 20px;
   box-shadow: var(--shadow-card);
   display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.aktuelles-header-row {
+  display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
 }
 
-.akt-period-btn,
+.akt-mode-btn,
 .akt-scope-btn {
   border: none;
   background: transparent;
@@ -1750,11 +1756,20 @@ svg *:focus {
   cursor: pointer;
 }
 
-.akt-period-btn.active,
+.akt-mode-btn.active,
 .akt-scope-btn.active {
   background: #ffffff;
   color: var(--ink);
   box-shadow: 0 1px 4px rgba(15, 23, 42, 0.1);
+}
+
+.live-origin-pill {
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #166534;
 }
 
 .aktuelles-feed {
