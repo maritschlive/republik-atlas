@@ -146,6 +146,10 @@ function switchView(viewName) {
   viewDecisions.classList.toggle('hidden', viewName !== 'decisions');
   viewParties.classList.toggle('hidden', viewName !== 'parties');
 
+  if (window.innerWidth <= 1120) {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   if (viewName === 'aktuelles') {
     renderAktuellesView();
   } else if (viewName === 'decisions') {
@@ -248,7 +252,7 @@ function renderMap() {
     g.addEventListener('mouseenter', (e) => handleStateHover(state, e));
     g.addEventListener('mousemove', (e) => positionTooltip(e));
     g.addEventListener('mouseleave', hideTooltip);
-    g.addEventListener('click', () => selectState(feat.id));
+    g.addEventListener('click', () => selectState(feat.id, { scrollOnMobile: true }));
 
     statesLayer.appendChild(g);
 
@@ -258,7 +262,7 @@ function renderMap() {
     });
 
     if (feat.callout) {
-      bg.addEventListener('click', () => selectState(feat.id));
+      bg.addEventListener('click', () => selectState(feat.id, { scrollOnMobile: true }));
       bg.addEventListener('mouseenter', (e) => handleStateHover(state, e));
       bg.addEventListener('mousemove', (e) => positionTooltip(e));
       bg.addEventListener('mouseleave', hideTooltip);
@@ -470,11 +474,18 @@ function syncInspectorTabUI() {
   });
 }
 
-function selectState(stateId) {
+function selectState(stateId, { scrollOnMobile = false } = {}) {
   appState.selectedId = stateId;
   stateSelect.value = stateId;
   syncMapVisualState();
   renderInspector(STATES[stateId]);
+
+  if (scrollOnMobile && window.innerWidth <= 820) {
+    const panel = document.querySelector('.inspector-panel');
+    if (panel) {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
 }
 
 function renderInspector(state) {

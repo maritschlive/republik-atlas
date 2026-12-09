@@ -2,7 +2,13 @@
 <html lang="de">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f4f6fa" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Republik-Atlas" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
     <title>Republik-Atlas · Deutsche Politik-Karte</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,7 +43,8 @@
 
         <button id="bund-btn" class="bund-pill" type="button" title="Bundesregierung, Bundestag & Bundesrat anzeigen">
           <span class="bund-dot" aria-hidden="true"></span>
-          <span>Bund: <strong>Friedrich Merz</strong> (CDU/CSU + SPD)</span>
+          <span class="bund-text-full">Bund: <strong>Friedrich Merz</strong> (CDU/CSU + SPD)</span>
+          <span class="bund-text-short">Bund</span>
         </button>
       </header>
 
