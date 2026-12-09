@@ -480,7 +480,7 @@ function selectState(stateId, { scrollOnMobile = false } = {}) {
   syncMapVisualState();
   renderInspector(STATES[stateId]);
 
-  if (scrollOnMobile && window.innerWidth <= 820) {
+  if (scrollOnMobile && window.innerWidth <= 960) {
     const panel = document.querySelector('.inspector-panel');
     if (panel) {
       panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
