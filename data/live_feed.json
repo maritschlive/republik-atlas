@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T21:46:21.229Z",
-  "updatedAtLabel": "9. Dez 2026, 22:46 Uhr",
+  "updatedAt": "2026-12-10T20:30:05.111Z",
+  "updatedAtLabel": "10. Dez 2026, 20:30 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -29,15 +29,99 @@
   ],
   "items": [
     {
+      "id": "ts-spd-vorsitz-klingbeil-bovenschulte-100",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T19:37:24.462Z",
+      "scope": "DE-HB",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Klingbeil trägt Bovenschulte Nachfolge an",
+      "summary": "Lars Klingbeil erwägt nach Informationen des ARD-Hauptstadtstudios einen Rückzug vom SPD-Parteivorsitz und hat Bremens Bürgermeister Bovenschulte als möglichen Nachfolger angesprochen.",
+      "parties": [
+        "SPD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
       "id": "rss-bundestag-0-2026-12-10",
       "date": "10. Dez 2026",
-      "isoDate": "2026-12-10T16:00:00.000Z",
+      "isoDate": "2026-12-10T19:15:00.000Z",
       "scope": "BUND",
       "institution": "Deutscher Bundestag",
-      "category": "Gesundheit",
+      "category": "Klima & Energie",
       "status": "Mitteilung",
-      "title": "Bundestag stimmt für Widerspruchslösung bei der Organspende",
-      "summary": "Nach einem vergeblichen Anlauf im Jahr 2020 hat der Bundestag die Einführung der Widerspruchslösung bei der Organspende beschlossen. 354 Abgeordnete stimmten am Mittwoch, 9. Dezember 2026, in dritter Beratung für einen entsprechenden fraktionsübergreifenden Gesetzentwurf (21/7570(Dokument,…",
+      "title": "Antrag zum Wirtschaftsstandort und zur Chipproduktion debattiert",
+      "summary": "Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals über einen Antrag der AfD-Fraktion mit dem Titel „Wirtschaftsstandort stärken – Wertschöpfungskette für die Chipproduktion in Deutschland ausbauen“ (21/9632(Dokument, öffnet ein neues Fenster)) debattiert. Nach 20-minütiger Aussp…",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wirtschaftsstandort-1238532"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "rss-bundestag-1-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T19:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Verwaltung",
+      "status": "Mitteilung",
+      "title": "Bundestag hebt Immunität von Steffen Janich auf",
+      "summary": "Ohne Aussprache hat der Bundestag am Donnerstag, 10. Dezember 2026, eine Beschlussempfehlung des Ausschusses für Wahlprüfung, Immunität und Geschäftsordnung (21/9712(Dokument, öffnet ein neues Fenster)) zu Immunitätsangelegenheiten angenommen. Damit genehmigte das Parlament einstimmig die …",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-immunitaet-1154868"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "ts-mpk-interview-schnieder-100",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T18:53:39.928Z",
+      "scope": "DE-RP",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "\"Das darf nicht Normalität werden\"",
+      "summary": "Ministerpräsidentenkonferenzen mit AfD-Beteiligung dürfen nicht normal werden, sagt der Ministerpräsident von Rheinland-Pfalz, Schnieder.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundestag-2-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T18:50:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Bundestag stimmt Novelle des Luftverkehrsgesetzes zu",
+      "summary": "Der Bundestag hat am Donnerstag, 10. Dezember 2026, nach 20-minütiger Aussprache den Entwurf der Bundesregierung für ein Siebzehntes Gesetz zur Änderung des Luftverkehrsgesetzes (21/7403(Dokument, öffnet ein neues Fenster)) in der vom Verkehrsausschuss geänderten Fassung (21/9686(Dokument,…",
       "parties": [
         "CDU",
         "CSU",
@@ -47,10 +131,296 @@
       "sources": [
         {
           "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-luftverkehrsgesetz-1154870"
         }
       ],
       "origin": "bundestag"
+    },
+    {
+      "id": "ts-faq-kuendigung-staatsvertrag-100",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T18:20:12.729Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Kann die AfD die Medienstaatsverträge kündigen?",
+      "summary": "Ein Überblick über das mögliche Verfahren, Fristen und Grenzen.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/faq-kuendigung-staatsvertrag-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundestag-3-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T18:15:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Sicherheit",
+      "status": "Mitteilung",
+      "title": "Anträge zur Lage der Menschenrechte in Afghanistan erörtert",
+      "summary": "Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals Anträge der Fraktion Bündnis 90/Die Grünen mit dem Titel „Schutz statt Deals mit den Taliban – Menschenrechte in Afghanistan verteidigen“ (21/9630(Dokument, öffnet ein neues Fenster)) und der Fraktion Die Linke mit dem Titel \"Auf…",
+      "parties": [
+        "GRUENE",
+        "LINKE"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-afghanistan-1238706"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "rss-bundestag-4-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T17:40:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Migration",
+      "status": "Mitteilung",
+      "title": "Regierungsbericht über Migration, Flüchtlinge und Integration debattiert",
+      "summary": "Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals über den als Unterrichtung (21/9100(Dokument, öffnet ein neues Fenster)) von der Bundesregierung vorgelegten 15. Bericht der Beauftragten der Bundesregierung für Migration, Flüchtlinge und Integration in Deutschland, Staatsminist…",
+      "parties": [
+        "SPD"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-migrationsbericht-1243522"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "rss-bundestag-5-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T17:05:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Haushalt",
+      "status": "Mitteilung",
+      "title": "Anträge zum Schutz der heimischen Tier- und Pflanzenwelt beraten",
+      "summary": "Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals drei Anträge der AfD-Fraktion zum Schutz der heimischen Tier- und Pflanzenwelt debattiert. Nach 30-minütiger Debatte wurden der Antrag „Unsere bedrohte Tier- und Pflanzenwelt schützen – Monitoring und Schadenserfassung invasiver …",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-tier-pflanzenwelt-1238708"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "rss-bundesregierung-0-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T16:32:38.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Wirtschaft",
+      "status": "Mitteilung",
+      "title": "Weniger Bürokratie, mehr digitale Services und schnellere Verfahren",
+      "summary": "Mit der Föderalen Modernisierungsagenda haben Bund und Länder vor einem Jahr die Weichen gestellt. Der Zweite Fortschrittsbericht zeigt nun: die Umsetzung kommt weiter voran und bringt spürbare Entlastungen für Bürgerinnen und Bürgern, Unternehmen und Verwaltung.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/fortschrittsbericht-modernisierungsagenda-2465956"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundestag-6-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T16:30:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Sicherheit",
+      "status": "Mitteilung",
+      "title": "Arbeitsförderung wird modernisiert und digitalisiert",
+      "summary": "Der Bundestag hat am Donnerstag, 10. Dezember 2027, nach halbstündiger Aussprache den Gesetzentwurf der Bundesregierung zur Modernisierung und Digitalisierung der Arbeitsförderung (21/7870(Dokument, öffnet ein neues Fenster), 21/8301(Dokument, öffnet ein neues Fenster)) in der vom Ausschus…",
+      "parties": [
+        "CDU",
+        "CSU",
+        "SPD",
+        "GRUENE"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-arbeitsfoerderung-digitalisierung-1243976"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "ts-kuendigung-medienstaatsvertraege-sachsen-anhalt-100",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T16:11:44.742Z",
+      "scope": "DE-ST",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "AfD will Medienstaatsverträge kündigen",
+      "summary": "Der Landtag in Magdeburg befasst sich kommende Woche mit der Kündigung der Rundfunkstaatsverträge.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundestag-7-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T16:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Sicherheit",
+      "status": "Mitteilung",
+      "title": "Abgesetzt: Abstimmung über das Reservestärkungsgesetz",
+      "summary": "Von der Tagesordnung des Plenums am Donnerstag, 10. Dezember 2026, abgesetzt hat der Bundestag die geplante Abstimmung über den Entwurf der Bundesregierung für ein „Reservestärkungsgesetz“ (21/8407(Dokument, öffnet ein neues Fenster)). Zur Abstimmung sollte ursprünglich die Beschlussempfeh…",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-reservestaerkungsgesetz-1238530"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "ts-afd-sachsen-anhalt-verfassungsschutz-102",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T14:16:04.101Z",
+      "scope": "DE-ST",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Sicherheit",
+      "status": "Aktuell",
+      "title": "Wie gefährdet ist der Verfassungsschutz?",
+      "summary": "Wegen der AfD-Regierung in Sachsen-Anhalt befürchten Experten eine Gefahr für den Verfassungsschutz.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-verfassungsschutz-102.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-bauen-soll-schneller-gehen-100",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T12:42:53.383Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Wohnungsbau soll schneller gehen",
+      "summary": "Der deutsche Wohnungsbau soll vereinfacht werden. Die Bundesregierung hat eine Änderung des Baurechts beschlossen.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-1-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T10:36:23.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Gemeinsam den Staat moderner und effizienter machen",
+      "summary": "Die weitere Modernisierung des Staates, eine sichere und bezahlbare Energieversorgung sowie die finanzielle Ausstattung der Kommunen: einige Schwerpunktthemen der Beratungen von Bundeskanzler Merz mit den Regierungschefinnen und - chefs der Länder.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/bk-mpk-dezember-26-2464612"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "ts-mohring-ausschluss-cdu-102",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T10:33:00.160Z",
+      "scope": "DE-ST",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "CDU-Politiker Mohring wehrt sich gegen Parteiausschluss",
+      "summary": "Mohring, neuer Staatssekretär in Sachsen-Anhalt, wehrt sich gegen das Ausschlussverfahren aus der CDU.",
+      "parties": [
+        "CDU"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-2-2026-12-10",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T07:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Gesundheit",
+      "status": "Mitteilung",
+      "title": "Fragen und Antworten zur Organspende",
+      "summary": "Der Deutsche Bundestag hat die Widerspruchsregelung für die Organ- und Gewebespende nach dem Tod beschlossen. Die neue Regelung soll ab dem 1. Januar 2030 gelten. Bis dahin gilt die bisherige Entscheidungsregelung. Wichtige Fragen und Antworten im Überblick.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/faq-organspende-2194126"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "ts-ministerpraesidentenkonferenz-siegmund-100",
+      "date": "10. Dez 2026",
+      "isoDate": "2026-12-10T03:05:10.412Z",
+      "scope": "DE-ST",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
+      "summary": "Für die anderen Teilnehmer wird es ein Spagat.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+        }
+      ],
+      "origin": "tagesschau"
     },
     {
       "id": "ts-schwesig-tagesthemen-100",
@@ -117,70 +487,6 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundestag-1-2026-12-09",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T18:55:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Besserer Schutz von informationstechnischen Systemen vor Angriffen",
-      "summary": "Der Bundestag hat am Mittwoch, 9. Dezember 2026, erstmals einen Antrag der AfD-Fraktion mit dem Titel „Informationstechnische Systeme besser vor Angriffen schützen – Nationale Krisenvorsorge stärken“ (21/9615(Dokument, öffnet ein neues Fenster)) beraten. Nach 30-minütiger Aussprache wurde …",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-krisenvorsorge-1238520"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-2-2026-12-09",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T18:20:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Haushalt",
-      "status": "Mitteilung",
-      "title": "Initiative für Gasreserve in erster Lesung",
-      "summary": "Die Abgeordneten des Bundestag haben sich am Mittwoch, 9. Dezember 2026, mit der Krisenvorsorge befasst. Dazu hatte die Bundesregierung einen Gesetzentwurf zur Einführung einer Gasreserve (21/9575(Dokument, öffnet ein neues Fenster)) vorgelegt. Die Vorlage wurde im Anschluss der Aussprache…",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-gasreserve-1243518"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-3-2026-12-09",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T17:45:00.000Z",
-      "scope": "DE-ST",
-      "institution": "Deutscher Bundestag",
-      "category": "Bildung",
-      "status": "Mitteilung",
-      "title": "Debatte zur Lage von Kunst und Kultur in Deutschland",
-      "summary": "Der Bundestag hat am Mittwoch, 9. Dezember 2026, drei Vorlagen zur Kunst und Kultur beraten. Zwei Anträge stammten von Bündnis 90/Die Grünen und trugen die Titel \"Kunstfreiheit schützen – Lage von Kunst und Kultur in Deutschland“ (21/9373(Dokument, öffnet ein neues Fenster)) sowie \"Öffentl…",
-      "parties": [
-        "CDU",
-        "CSU",
-        "GRUENE",
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-kunstfreiheit-1238518"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
       "id": "ts-merz-befragung-tumulte-100",
       "date": "9. Dez 2026",
       "isoDate": "2026-12-09T16:28:00.000Z",
@@ -204,139 +510,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "ts-kabinett-siegmund-sachsen-anhalt-100",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T15:50:02.574Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Fachwissen? Eher in der zweiten Reihe",
-      "summary": "Die AfD besetzt die politische Spitze, das Fachwissen kommt oft aus der zweiten Reihe.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundestag-4-2026-12-09",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T15:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Soziales",
-      "status": "Mitteilung",
-      "title": "Unterstützung für Reformen in der psychiatrischen Versorgung",
-      "summary": "Reformen in der psychiatrischen Versorgung sind nach übereinstimmender Sachverständigenmeinung überfällig. Die Expertinnen und Experten äußerten sich am Mittwoch, 9. Dezember 2026, in einer öffentlichen Anhörung des Gesundheitsausschusses zu einem Antrag der Fraktion Bündnis 90/Die Grünen …",
-      "parties": [
-        "GRUENE"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-pa-gesundheit-1238326"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-5-2026-12-09",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T14:55:00.000Z",
-      "scope": "DE-ST",
-      "institution": "Deutscher Bundestag",
-      "category": "Sicherheit",
-      "status": "Mitteilung",
-      "title": "Nach Sachsen-Anhalt-Wahl: Heftige Debatte zum Schutz der Demokratie",
-      "summary": "Einen Tag nach der Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten von Sachsen-Anhalt ist es im Bundestag zu einer heftigen Kontroverse über die erste Bildung einer AfD-Landesregierung in Deutschland gekommen. \"Heute ist der erste Tag des Endes der Regierung Siegmund\", sagte Kathari…",
-      "parties": [
-        "CDU",
-        "CSU",
-        "SPD",
-        "GRUENE"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-aktuelle-stunde-demokratie-1243968"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-6-2026-12-09",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T14:46:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Haushalt",
-      "status": "Mitteilung",
-      "title": "Wildberger zieht Zwischenbilanz bei Staatsmodernisierung",
-      "summary": "Digitalminister Dr. Karsten Wildberger (CDU) hat eine positive Zwischenbilanz bei der Staatsmodernisierung und beim Bürokratieabbau gezogen. In der laufenden Legislaturperiode seien bislang 100 Vorhaben mit einer Gesamtentlastung von 19,2 Milliarden Euro auf den Weg gebracht worden, berich…",
-      "parties": [
-        "CDU"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-pa-digitales-1243092"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-7-2026-12-09",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T14:30:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Bildung",
-      "status": "Mitteilung",
-      "title": "Anhörung zur Modernisierung des Schiedsverfahrensrechts",
-      "summary": "Die von der Bundesregierung geplante Modernisierung des Schiedsverfahrensrechts ist bei einer öffentlichen Anhörung im Ausschuss für Recht und Verbraucherschutz am Mittwochnachmittag, 9. Dezember 2026, auf ein positives Echo gestoßen. Die Sachverständigen begrüßten grundsätzlich den von de…",
-      "parties": [
-        "CDU",
-        "CSU",
-        "SPD",
-        "GRUENE"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-pa-recht-1233836"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "ts-afd-weidel-wahl-siegmund-100",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T13:41:42.614Z",
-      "scope": "DE-ST",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Die AfD plant fürs Land und träumt vom Bund",
-      "summary": "Alice Weidel macht klar, was die AfD in Sachsen-Anhalt umsetzen will - und irgendwann vielleicht im Bund.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/afd-weidel-wahl-siegmund-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-0-2026-12-09",
+      "id": "rss-bundesregierung-3-2026-12-09",
       "date": "9. Dez 2026",
       "isoDate": "2026-12-09T13:40:48.000Z",
       "scope": "BUND",
@@ -355,29 +529,7 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "ts-afd-regierung-sachsen-anhalt-102",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T13:22:25.278Z",
-      "scope": "DE-ST",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "\"Die Entzauberung wird mitnichten eintreten\"",
-      "summary": "Die AfD-Regierung in Sachsen-Anhalt werde professionell auftreten, sagt Politologe Höhne. Es komme nun vor allem auf die CDU an.",
-      "parties": [
-        "CDU",
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-102.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-1-2026-12-09",
+      "id": "rss-bundesregierung-4-2026-12-09",
       "date": "9. Dez 2026",
       "isoDate": "2026-12-09T13:06:49.000Z",
       "scope": "BUND",
@@ -396,7 +548,7 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "rss-bundesregierung-2-2026-12-09",
+      "id": "rss-bundesregierung-5-2026-12-09",
       "date": "9. Dez 2026",
       "isoDate": "2026-12-09T11:31:42.000Z",
       "scope": "BUND",
@@ -415,149 +567,27 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "ts-wahl-siegmund-ministerpraesident-stimmen-100",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T11:26:37.038Z",
-      "scope": "DE-ST",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Wer waren die fünf Abweichler?",
-      "summary": "Siegmund erhielt bei der Ministerpräsidentenwahl fünf Stimmen mehr als die AfD Sitze im Landtag hat.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-3-2026-12-09",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T11:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "So beantragen Sie online die Förderung der Bundesregierung",
-      "summary": "Käuferinnen und Käufer von Elektroautos können bis zu 6.000 Euro Zuschuss online beantragen. Das Förderprogramm zielt besonders auf Familien mit kleineren und mittleren Einkommen. Gleichzeitig kurbelt es die Autoindustrie an und stärkt den Klimaschutz.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/e-auto-foerderportal-2403088"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "ts-afd-verbotsverfahren-110",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T09:41:57.399Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Wissenschaftler warnen vor Folgen eines Verbotsverfahrens",
-      "summary": "Mehrere Bundesländer wollen erneut ein AfD-Verbotsverfahren auf den Weg bringen - doch daran gibt es Kritik.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-110.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-bundestag-organspende-widerspruchsloesung-100",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T09:09:11.998Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Gesundheit",
-      "status": "Aktuell",
-      "title": "Neuregelung der Organspende - diese Vorschläge gibt es",
-      "summary": "Der Bundestag soll heute über neue Regelungen zur Organspende abstimmen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-organspende-widerspruchsloesung-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-4-2026-12-09",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T07:45:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Produkthaftung im Zeichen von Digitalisierung und Künstlicher Intelligenz",
-      "summary": "Das von der Bundesregierung auf den Weg gebrachte Gesetz zur Modernisierung des Produkthaftungsrechts ist in Kraft. Ziel ist es, die Produkthaftung an Anforderungen der Digitalisierung anzupassen. Auch Software und Künstliche Intelligenz werden berücksichtigt.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/produkthaftung-digitalisierung-ki-2399966"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "ts-afd-ministerpraesident-sachsen-anhalt-folgen-100",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T07:37:14.290Z",
-      "scope": "DE-ST",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "\"AfD wird in Sachsen-Anhalt ein Modell sehen\"",
-      "summary": "Für den Rechtsextremismus-Experten Begrich ist die Siegmund-Wahl ein \"tiefer zeitgeschichtlicher Einschnitt\".",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-afd-regierung-sachsen-anhalt-cdu-spd-100",
-      "date": "9. Dez 2026",
-      "isoDate": "2026-12-09T04:22:34.808Z",
-      "scope": "DE-ST",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Wahl von Siegmund erhöht Druck auf Merz",
-      "summary": "Die AfD-Regierung in Sachsen-Anhalt wird zur Belastungsprobe für die schwarz-rote Koalition im Bund.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesrat-0-2026-12-07",
+      "id": "rss-bundesrat-0-2026-12-08",
       "date": "8. Dez 2026",
+      "isoDate": "2026-12-08T12:45:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesrat",
+      "category": "Haushalt",
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Haushalt 2027, Strom- und Zuckersteuer, Verbot von Pfefferpistolen und Modernisierung der Fahrschulausbildung",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesrat",
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
+        }
+      ],
+      "origin": "bundesrat"
+    },
+    {
+      "id": "rss-bundesrat-1-2026-12-07",
+      "date": "7. Dez 2026",
       "isoDate": "2026-12-07T23:00:00.000Z",
       "scope": "BUND",
       "institution": "Bundesrat",
@@ -570,44 +600,6 @@
         {
           "label": "Bundesrat",
           "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/26.html#top-26"
-        }
-      ],
-      "origin": "bundesrat"
-    },
-    {
-      "id": "rss-bundesrat-1-2026-12-07",
-      "date": "8. Dez 2026",
-      "isoDate": "2026-12-07T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | K.-o.-Tropfen",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/10.html#top-10"
-        }
-      ],
-      "origin": "bundesrat"
-    },
-    {
-      "id": "rss-bundesrat-2-2026-12-07",
-      "date": "8. Dez 2026",
-      "isoDate": "2026-12-07T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | Nachrichtendienste",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/07.html#top-7"
         }
       ],
       "origin": "bundesrat"
