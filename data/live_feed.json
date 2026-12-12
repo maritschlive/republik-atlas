@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T21:38:23.908Z",
-  "updatedAtLabel": "11. Dez 2026, 21:38 Uhr",
+  "updatedAt": "2026-12-12T20:19:40.472Z",
+  "updatedAtLabel": "12. Dez 2026, 20:19 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -28,6 +28,91 @@
     }
   ],
   "items": [
+    {
+      "id": "ts-anti-afd-demonstrationen-100",
+      "date": "12. Dez 2026",
+      "isoDate": "2026-12-12T19:17:42.342Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Zehntausende demonstrieren gegen die AfD",
+      "summary": "In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-afd-sachsen-anhalt-gerichte-100",
+      "date": "12. Dez 2026",
+      "isoDate": "2026-12-12T14:40:59.095Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Verwaltung",
+      "status": "Aktuell",
+      "title": "Ist die Unabhängigkeit der Gerichte in Gefahr?",
+      "summary": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Was heißt das für Justiz und Staatsanwaltschaft?",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-kanzler-merz-rueckhalt-cdu-csu-spd-100",
+      "date": "12. Dez 2026",
+      "isoDate": "2026-12-12T12:10:28.252Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Der Stuhl des Kanzlers wackelt",
+      "summary": "Es gibt die zunehmende Meinung, dass die Union mit Merz als Kanzler nicht mehr gut beraten ist.",
+      "parties": [
+        "CDU",
+        "CSU"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-spd-vorsitz-suche-100",
+      "date": "12. Dez 2026",
+      "isoDate": "2026-12-12T11:59:49.113Z",
+      "scope": "DE-MV",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Schwesig darf ihren Co-Chef selbst vorschlagen",
+      "summary": "Die Chef-Suche in der SPD geht weiter. Immer mehr Kandidaten sagen offenbar ab.",
+      "parties": [
+        "SPD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
     {
       "id": "rss-bundestag-0-2026-12-12",
       "date": "12. Dez 2026",
@@ -259,6 +344,25 @@
       "origin": "bundesregierung"
     },
     {
+      "id": "rss-bundesrat-0-2026-12-11",
+      "date": "11. Dez 2026",
+      "isoDate": "2026-12-11T14:15:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesrat",
+      "category": "Haushalt",
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Haushalt 2027, Strom- und Zuckersteuer, Organspenden und ein verfassungsrechtlicher Prüfauftrag",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesrat",
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
+        }
+      ],
+      "origin": "bundesrat"
+    },
+    {
       "id": "ts-wohngeld-reform-bundestag-100",
       "date": "11. Dez 2026",
       "isoDate": "2026-12-11T13:47:11.833Z",
@@ -477,121 +581,22 @@
       "origin": "tagesschau"
     },
     {
-      "id": "ts-schutz-fluglaerm-100",
-      "date": "11. Dez 2026",
-      "isoDate": "2026-12-11T02:10:00.336Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Bundestag beschließt mehr Lärmschutz an Flughäfen",
-      "summary": "Airlines sollen etwa angehalten werden, leisere Flugzeuge anzuschaffen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-kanzleramt-treffe-mit-siegmund-100",
+      "id": "rss-bundesrat-1-2026-12-10",
       "date": "10. Dez 2026",
-      "isoDate": "2026-12-10T20:54:11.387Z",
+      "isoDate": "2026-12-10T23:00:00.000Z",
       "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
+      "institution": "Bundesrat",
       "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Bemühen um \"professionellen Umgang\" - und ein Disput",
-      "summary": "Erstmals hat eine Ministerpräsidentenkonferenz mit AfD-Beteiligung stattgefunden - für viele ist das ein Spagat.",
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Umgang mit der AfD",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
       "parties": [
         "AFD"
       ],
       "sources": [
         {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/kanzleramt-treffe-mit-siegmund-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-spd-vorsitz-klingbeil-bovenschulte-100",
-      "date": "10. Dez 2026",
-      "isoDate": "2026-12-10T19:37:24.462Z",
-      "scope": "DE-HB",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Klingbeil trägt Bovenschulte Nachfolge an",
-      "summary": "Dies deutet einen Rückzug des Bundesfinanzministers vom SPD-Vorsitz an.",
-      "parties": [
-        "SPD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-mpk-interview-schnieder-100",
-      "date": "10. Dez 2026",
-      "isoDate": "2026-12-10T18:53:39.928Z",
-      "scope": "DE-RP",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "\"Das darf nicht Normalität werden\"",
-      "summary": "Ministerpräsidentenkonferenzen mit AfD-Beteiligung dürfen nicht normal werden, sagt der Ministerpräsident von Rheinland-Pfalz, Schnieder.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesrat-0-2026-12-07",
-      "date": "7. Dez 2026",
-      "isoDate": "2026-12-07T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | Pfefferpistolen",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [],
-      "sources": [
-        {
           "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/26.html#top-26"
-        }
-      ],
-      "origin": "bundesrat"
-    },
-    {
-      "id": "rss-bundesrat-1-2026-12-07",
-      "date": "7. Dez 2026",
-      "isoDate": "2026-12-07T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | K.-o.-Tropfen",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/10.html#top-10"
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/64.html#top-64"
         }
       ],
       "origin": "bundesrat"
