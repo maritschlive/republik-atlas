@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T20:19:40.472Z",
-  "updatedAtLabel": "12. Dez 2026, 20:19 Uhr",
+  "updatedAt": "2026-12-13T19:39:44.572Z",
+  "updatedAtLabel": "13. Dez 2026, 19:39 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -29,9 +29,94 @@
   ],
   "items": [
     {
+      "id": "ts-afd-sachsen-anhalt-migration-102",
+      "date": "13. Dez 2026",
+      "isoDate": "2026-12-13T16:29:04.919Z",
+      "scope": "DE-ST",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Sind Siegmunds Migrationspläne rechtlich zulässig?",
+      "summary": "Eine \"migrationspolitische Kehrtwende\" und eine Vielzahl von Einzelmaßnahmen kündigt die AfD in Sachsen-Anhalt an.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-mpk-ost-siegmund-streit-100",
+      "date": "13. Dez 2026",
+      "isoDate": "2026-12-13T13:33:45.577Z",
+      "scope": "DE-ST",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Ungewisse Zukunft für Treffen der Ostländer",
+      "summary": "Durch AfD-Ministerpräsident Siegmund gibt es eine Diskussion um die Fortsetzung der regelmäßigen Treffen.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-linke-schwerdtner-pantisano-afd-siegmund-100",
+      "date": "13. Dez 2026",
+      "isoDate": "2026-12-13T05:03:32.600Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Linke beschließt Anti-AfD-Plan",
+      "summary": "Die AfD gewinnt an Einfluss, die Linke sucht nach einer Antwort.",
+      "parties": [
+        "AFD",
+        "LINKE"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-spd-parteifuehrung-debatte-100",
+      "date": "12. Dez 2026",
+      "isoDate": "2026-12-12T22:44:44.173Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "SPD-Politiker werben für Jung als Co-Parteichef",
+      "summary": "Heil, Jung und Lauterbach sind inzwischen im Gespräch. Die Namensliste ist damit länger geworden.",
+      "parties": [
+        "SPD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
       "id": "ts-anti-afd-demonstrationen-100",
       "date": "12. Dez 2026",
-      "isoDate": "2026-12-12T19:17:42.342Z",
+      "isoDate": "2026-12-12T20:35:34.882Z",
       "scope": "BUND",
       "institution": "ARD Tagesschau (Inland)",
       "category": "Parlament",
@@ -442,27 +527,6 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "ts-spd-parteivorsitz-schwesig-heil-klingbeil-100",
-      "date": "11. Dez 2026",
-      "isoDate": "2026-12-11T12:39:45.185Z",
-      "scope": "DE-MV",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Schwesig, Heil - und was ist mit Klingbeil?",
-      "summary": "Bislang gibt es zwei offizielle Kandidaturen für die Wahl der neuen SPD-Spitze im Januar.",
-      "parties": [
-        "SPD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-schwesig-heil-klingbeil-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
       "id": "rss-bundesregierung-3-2026-12-11",
       "date": "11. Dez 2026",
       "isoDate": "2026-12-11T12:07:17.000Z",
@@ -480,25 +544,6 @@
         }
       ],
       "origin": "bundesregierung"
-    },
-    {
-      "id": "ts-bundestag-pflegereform-100",
-      "date": "11. Dez 2026",
-      "isoDate": "2026-12-11T11:27:09.035Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Gesundheit",
-      "status": "Aktuell",
-      "title": "Bundestag beschließt schwarz-rote Pflegereform",
-      "summary": "Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
-        }
-      ],
-      "origin": "tagesschau"
     },
     {
       "id": "rss-bundesregierung-4-2026-12-11",
@@ -537,48 +582,6 @@
         }
       ],
       "origin": "bundesregierung"
-    },
-    {
-      "id": "ts-mohring-cdu-parteiausschluss-100",
-      "date": "11. Dez 2026",
-      "isoDate": "2026-12-11T09:53:53.015Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "CDU spricht sich für Parteiausschluss Mohrings aus",
-      "summary": "Nun befasst sich ein Parteigericht mit dem Fall.",
-      "parties": [
-        "CDU"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-hubig-afd-verbot-100",
-      "date": "11. Dez 2026",
-      "isoDate": "2026-12-11T08:28:52.242Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Hubig wirbt für Arbeitsgruppe zu AfD-Verbotsverfahren",
-      "summary": "Ob ein AfD-Verbotsverfahren Erfolg hätte oder sogar kontraproduktiv wäre, ist umstritten.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html"
-        }
-      ],
-      "origin": "tagesschau"
     },
     {
       "id": "rss-bundesrat-1-2026-12-10",
