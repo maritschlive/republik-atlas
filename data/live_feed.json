@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T10:53:56.450Z",
-  "updatedAtLabel": "18. Dez 2026, 10:53 Uhr",
+  "updatedAt": "2026-12-19T10:25:25.968Z",
+  "updatedAtLabel": "19. Dez 2026, 10:25 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -29,6 +29,107 @@
   ],
   "items": [
     {
+      "id": "ts-tschentscher-afd-tagesthemen-100",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T23:02:23.306Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "\"Ein starkes Signal an Dobrindt und die Regierung\"",
+      "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-dobrindt-afd-verbotsverfahren-104",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T19:25:47.612Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Dobrindt will Arbeitsgruppe offenbar nicht einberufen",
+      "summary": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-aigner-kandidatur-bundespraesidentin-100",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T18:53:05.216Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Aigner offiziell als Bundespräsidentin vorgeschlagen",
+      "summary": "Die Bundesversammlung kommt am 30. Januar zusammen. Aigners Wahl gilt als sicher.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-afd-pruefverfahren-100",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T17:54:31.128Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Lebhafte Debatte - klares Ergebnis",
+      "summary": "Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-bundesrat-pflege-organspende-zuckersteuer-100",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T16:33:43.997Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Was der Bundesrat noch gebilligt hat",
+      "summary": "Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
       "id": "rss-bundesregierung-0-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T16:23:07.000Z",
@@ -48,20 +149,43 @@
       "origin": "bundesregierung"
     },
     {
+      "id": "ts-heil-schwesig-koalition-100",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T15:58:41.811Z",
+      "scope": "DE-MV",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Ein schwarz-rotes Bekenntnis gegen \"absurde\" Debatten",
+      "summary": "Nach Schwesig hat sich auch ihr Wunschpartner an der SPD-Spitze, Hubertus Heil, klar zur Koalition mit der Union bekannt.",
+      "parties": [
+        "CDU",
+        "CSU",
+        "SPD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/heil-schwesig-koalition-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
       "id": "rss-bundesregierung-1-2026-12-18",
       "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T10:30:00.000Z",
+      "isoDate": "2026-12-18T13:51:00.000Z",
       "scope": "BUND",
       "institution": "Bundesregierung",
       "category": "Parlament",
       "status": "Mitteilung",
-      "title": "Gut ausgebildete und verfügbare Reservisten stärken Verteidigungsfähigkeit",
-      "summary": "Aufgrund der veränderten Bedrohungslage sollen die Rahmenbedingungen für den Aufbau einer starken und verlässlichen Reserve geschaffen werden. Deshalb hat der Bundestag das Reservestärkungsgesetz beschlossen.",
+      "title": "Zuckergetränkesteuer soll Gesundheitssystem entlasten",
+      "summary": "Die Einführung einer Zuckergetränkesteuer ab 2028 soll den Zuckerkonsum und die dadurch verursachten Erkrankungen eindämmen. So sollen auch die Kosten im Gesundheitssystem sinken, was allen zugute kommt, die Beiträge zahlen.",
       "parties": [],
       "sources": [
         {
           "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-reservestaerkungsgsetz-2445516"
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018"
         }
       ],
       "origin": "bundesregierung"
@@ -69,21 +193,256 @@
     {
       "id": "rss-bundesregierung-2-2026-12-18",
       "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T10:30:00.000Z",
+      "isoDate": "2026-12-18T13:13:18.000Z",
       "scope": "BUND",
       "institution": "Bundesregierung",
-      "category": "Klima & Energie",
+      "category": "Soziales",
       "status": "Mitteilung",
-      "title": "Energiepolitik: Planbar, effizient und sicher",
-      "summary": "Mit der EEG-Novelle und dem Netzanschlusspaket will die Bundesregierung die Energiewende kosteneffizient und pragmatisch zum Erfolg führen. Energie soll auch künftig bezahlbar und die Versorgung sicher sein. Lesen Sie hier die wichtigsten Informationen.",
+      "title": "Regelbedarfe bleiben stabil",
+      "summary": "Wer bedürftig ist, hat Anspruch auf Sozialleistungen. Das Kabinett hat nun ein Gesetz beschlossen, das die Höhe der Grundsicherung und der Asylbewerberleistungen auf Grundlage neuer Daten neu ermittelt. Ein Ergebnis: Die Regelbedarfe bleiben stabil bis Juli 2028.",
       "parties": [],
       "sources": [
         {
           "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636"
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/regelbedarfsermittlungsgesetz-2466226"
         }
       ],
       "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-3-2026-12-18",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T12:43:51.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Gegen missbräuchliche Preisaufschläge",
+      "summary": "Hohe Spritpreise im Zuge der Nahost-Krise belasten viele. Daher will die Bundesregierung ab Januar 2027 befristet Höchstpreise für Benzin und Diesel festlegen. Bundestag und Bundesrat haben der Regelung für den krisenbedingten Spritpreisdeckel zugestimmt.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/spritpreisdeckel-beschlossen-2463468"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundestag-0-2026-12-18",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T12:40:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Klima & Energie",
+      "status": "Mitteilung",
+      "title": "Fraktionen äußern sich zu hohen Lebenshaltungskosten vor den Feiertagen",
+      "summary": "Zum Abschluss des Sitzungstages am Freitag, 18. Dezember 2026, mit dem das Sitzungsjahr 2026 endet, fand im Bundestag eine Aktuelle Stunde zum Thema „Bezahlbare Festtage – Entlastungsoffensive jetzt“ statt. Dabei wiederholte Janine Wissler (Die Linke) die sozialpolitischen Forderungen ihre…",
+      "parties": [
+        "CDU",
+        "CSU",
+        "SPD",
+        "GRUENE"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-aktuelle-stunde-entlastungen-1245334"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "ts-bundesrat-pruefung-afd-verbotsverfahren-100",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T12:25:41.249Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
+      "summary": "Der Bundesrat hat die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beschlossen.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-faq-afd-verbot-bundesrat-100",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T12:25:31.921Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Wann kann man eine Partei verbieten?",
+      "summary": "Eine Option bei den Beratungen der Bund-Länder-Arbeitsgruppe: Ein AfD-Verbotsverfahren. Was wären die Voraussetzungen?",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-bundestag-ip-adressdatenspeicherung-100",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T12:21:59.584Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Bundestag beschließt Speicherpflicht für IP-Adressen",
+      "summary": "Seit Jahren streitet die Politik über die Vorratsdatenspeicherung. Jetzt wurde eine neue Regelung beschlossen.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-4-2026-12-18",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T12:15:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Haushalt",
+      "status": "Mitteilung",
+      "title": "Mehr Unterstützung für den Mittelstand und Startups",
+      "summary": "Junge Unternehmen sind oft strukturell benachteiligt, wenn es um Zugang zu Kapital geht. Die Bundesregierung fördert daher besonders diese Unternehmen mit Mitteln aus dem ERP-Sondervermögen. Im Jahr 2027 steigt das Fördervolumen auf zwölf Milliarden Euro.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/mittelstand-bundesregierung-2449296"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundestag-1-2026-12-18",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T12:05:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Sicherheit",
+      "status": "Mitteilung",
+      "title": "Bundesweite Erfassung jugendlicher Intensiv- und Mehrfachtäter beraten",
+      "summary": "„Jugendliche Intensiv- und Mehrfachtäter bundesweit erfassen – Erkenntnisgrundlage verbessern und konsequentes Handeln ermöglichen“ lautet der Titel eines Antrags der AfD-Fraktion (21/9891(Dokument, öffnet ein neues Fenster)), den der Bundestag am Freitag, 18. Dezember 2026, erstmals debat…",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-jugendliche-taeter-1244662"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "rss-bundesregierung-5-2026-12-18",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T12:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Sicherheit",
+      "status": "Mitteilung",
+      "title": "Nachrichtendienstrecht wird reformiert",
+      "summary": "Ein handlungsfähiger Staat ist die Grundlage für Sicherheit, Stabilität und Wohlstand. Warum dies wichtig ist, erfahren Sie in den Fragen und Antworten.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/bnd-nachrichtendienste-reform-2449400"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundestag-2-2026-12-18",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T11:30:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Verwaltung",
+      "status": "Mitteilung",
+      "title": "Bundestag beschließt das Bundesopferbeauftragtengesetz",
+      "summary": "Der Bundestag hat am Freitag, 18. Dezember 2026, das sogenannte Bundesopferbeauftragtengesetz, 21/8413(Dokument, öffnet ein neues Fenster)) beschlossen. Mit dem Gesetz will die Bundesregierung eine dauerhafte rechtliche Grundlage für das Amt ihres Beauftragten „für die Anliegen von Betroff…",
+      "parties": [
+        "CDU",
+        "CSU",
+        "SPD",
+        "GRUENE"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-opferbeauftragter-1245332"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "rss-bundestag-3-2026-12-18",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T11:20:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Gesundheit",
+      "status": "Mitteilung",
+      "title": "Anträge für einen Silvester-Böllerstopp beraten",
+      "summary": "Der Bundestag hat am Freitag, 18. Dezember 2026, über Anträge der Fraktion Bündnis 90/Die Grünen mit den Titeln \"Böllerstopp jetzt – Für ein friedliches und farbenfrohes Silvester für alle\" (21/9889(Dokument, öffnet ein neues Fenster)) und der Fraktion Die Linke mit dem Titel \"Lokale Regel…",
+      "parties": [
+        "CDU",
+        "CSU",
+        "SPD",
+        "GRUENE"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-boeller-1245330"
+        }
+      ],
+      "origin": "bundestag"
+    },
+    {
+      "id": "rss-bundestag-4-2026-12-18",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T10:55:00.000Z",
+      "scope": "BUND",
+      "institution": "Deutscher Bundestag",
+      "category": "Sicherheit",
+      "status": "Mitteilung",
+      "title": "Bundestag beschließt Stärkung von Medizinregistern",
+      "summary": "Der Bundestag hat am Freitag, 18. Dezember 2026, den Gesetzentwurf der Bundesregierung „zur Stärkung von Medizinregistern und zur Verbesserung der Medizinregisterdatennutzung“ (21/5922(Dokument, öffnet ein neues Fenster)) in der vom Gesundheitsausschuss geänderten Fassung (21/9932(Dokument…",
+      "parties": [
+        "CDU",
+        "CSU",
+        "SPD",
+        "GRUENE"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-medizinregister-1244640"
+        }
+      ],
+      "origin": "bundestag"
     },
     {
       "id": "ts-bundesrat-spritpreisdeckel-zustimmung-100",
@@ -126,66 +485,31 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-3-2026-12-18",
+      "id": "rss-bundestag-5-2026-12-18",
       "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T09:17:00.000Z",
+      "isoDate": "2026-12-18T09:10:00.000Z",
       "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Verwaltung",
+      "institution": "Deutscher Bundestag",
+      "category": "Soziales",
       "status": "Mitteilung",
-      "title": "Digitale Belege statt Papierbons",
-      "summary": "Die Pflicht zur Ausgabe von Kassenbelegen aus Papier soll ab 2028 wegfallen. Stattdessen sollen Belege digital bereitgestellt werden. Darüber hinaus sieht die Bundesregierung weitere Maßnahmen gegen Steuerhinterziehung vor.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/abschaffung-bonpflicht-2453568"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-4-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T09:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Kampf gegen Menschenhandel stärken",
-      "summary": "Menschenhandel ist in jeglicher Form verachtenswert. Täter kommen allzu oft ohne Strafen davon. Der Bundestag hat nun ein Gesetz zur Stärkung der strafrechtlichen Verfolgung des Menschenhandels und der sexuellen Ausbeutung beschlossen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/menschenhandel-gesetz-2432544"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "ts-faq-afd-verbot-bundesrat-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T08:16:14.239Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Wann kann man eine Partei verbieten?",
-      "summary": "Eine Option bei den Beratungen der Bund-Länder-Arbeitsgruppe: Ein AfD-Verbotsverfahren. Was wären die Voraussetzungen?",
+      "title": "Oppositionsanträge zur Rentenpolitik abgelehnt",
+      "summary": "Der Bundestag hat sich am Freitag, 18. Dezember 2026, mit parlamentarischen Initiativen der Fraktion Die Linke und der Fraktion Bündnis 90/Die Grünen zur Rentenpolitik befasst. In jeweils namentlicher Abstimmung wurden die Anträge der Linken mit den Titeln „Keine weitere Erhöhung der Regel…",
       "parties": [
-        "AFD"
+        "CDU",
+        "CSU",
+        "SPD",
+        "GRUENE"
       ],
       "sources": [
         {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html"
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-regelaltersgrenze-1244656"
         }
       ],
-      "origin": "tagesschau"
+      "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-0-2026-12-18",
+      "id": "rss-bundestag-6-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T08:00:00.000Z",
       "scope": "BUND",
@@ -204,156 +528,6 @@
         {
           "label": "Deutscher Bundestag",
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundesregierung-5-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T08:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Neues Sanktionspaket gegen Russland",
-      "summary": "Die EU-Staaten haben sich auf ein 22. Sanktionspaket gegen Russland geeinigt. Mit den neuen Maßnahmen erhöht die Europäische Union den Druck auf Russland weiter und bekräftigt ihre Unterstützung für eine freie und souveräne Ukraine.",
-      "parties": [
-        "CDU",
-        "CSU"
-      ],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/eu-sanktionen-2250316"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundestag-1-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T07:55:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Soziales",
-      "status": "Mitteilung",
-      "title": "Anträge zur Rentenpolitik werden namentlich abgestimmt",
-      "summary": "Der Bundestag befasst sich am Freitag, 18. Dezember 2026, mit parlamentarischen Initiativen der Fraktion Die Linke zur Rente. Über die Anträge mit den Titeln „Keine weitere Erhöhung der Regelaltersgrenze“ (21/8388(Dokument, öffnet ein neues Fenster)), „Abschlagsfreie Rente für besonders la…",
-      "parties": [
-        "GRUENE",
-        "LINKE"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-regelaltersgrenze-1244656"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-2-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T07:50:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Sicherheit",
-      "status": "Mitteilung",
-      "title": "Gesetzentwurf zu Medizinregistern wird namentlich abgestimmt",
-      "summary": "Der Bundestag stimmt am Donnerstag, 17. Dezember 2026, namentlich über den Gesetzentwurf der Bundesregierung „zur Stärkung von Medizinregistern und zur Verbesserung der Medizinregisterdatennutzung“ (21/5922(Dokument, öffnet ein neues Fenster)) in einer vom Gesundheitsausschuss geänderten F…",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-medizinregister-1244640"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-3-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T07:45:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Gesundheit",
-      "status": "Mitteilung",
-      "title": "Anträge für einen Silvester-Böllerstopp",
-      "summary": "Der Bundestag debattiert am Freitag, 18. Dezember 2026, über Anträge der Fraktion Bündnis 90/Die Grünen mit den Titeln \"Böllerstopp jetzt – Für ein friedliches und farbenfrohes Silvester für alle\" (21/9889(Dokument, öffnet ein neues Fenster)) und der Fraktion Die Linke mit dem Titel \"Lokal…",
-      "parties": [
-        "CDU",
-        "CSU",
-        "SPD",
-        "GRUENE"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-boeller-1245330"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-4-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T07:40:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Verwaltung",
-      "status": "Mitteilung",
-      "title": "Abstimmung über das Bundesopferbeauftragtengesetz",
-      "summary": "Der Bundestag entscheidet am Freitag, 18. Dezember 2026, über das sogenannte Bundesopferbeauftragtengesetz, 21/8413(Dokument, öffnet ein neues Fenster)). Mit dem Gesetz will die Bundesregierung eine dauerhafte rechtliche Grundlage für das Amt ihres Beauftragten „für die Anliegen von Betrof…",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-opferbeauftragter-1245332"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-5-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T07:35:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Sicherheit",
-      "status": "Mitteilung",
-      "title": "Bundesweite Erfassung jugendlicher Intensiv- und Mehrfachtäter",
-      "summary": "„Jugendliche Intensiv- und Mehrfachtäter bundesweit erfassen – Erkenntnisgrundlage verbessern und konsequentes Handeln ermöglichen“ lautet der Titel eines von der AfD-Fraktion eingebrachten Antrags (21/9891(Dokument, öffnet ein neues Fenster)), der am Freitag, 18. Dezember 2026, auf der Ta…",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-jugendliche-taeter-1244662"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-6-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T07:30:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Aussprache über die Lebenshaltungskosten",
-      "summary": "Der Bundestag debattiert am Freitag, 18. Dezember 2026, über die Lebenshaltungskosten. Als letzter Tagesordnungspunkt wird auf Verlangen der Fraktion Die Linke eine Aktuelle Stunde mit dem Titel „Bezahlbare Festtage – Entlastungsoffensive jetzt“ aufgerufen. Für die Aussprache ist eine Stun…",
-      "parties": [
-        "LINKE"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-aktuelle-stunde-entlastungen-1245334"
         }
       ],
       "origin": "bundestag"
@@ -378,221 +552,60 @@
       "origin": "tagesschau"
     },
     {
-      "id": "ts-bundesrat-afd-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T02:03:27.648Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Bundesrat berät über AfD-Prüfverfahren",
-      "summary": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundestag-7-2026-12-17",
+      "id": "rss-bundesrat-0-2026-12-17",
       "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T22:50:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Soziales",
-      "status": "Mitteilung",
-      "title": "Anträge zur Situation in Georgien erörtert",
-      "summary": "„Für ein demokratisches Georgien in Europa – Rechtsstaatlichkeit einfordern und Zivilgesellschaft stärken“ lautet ein Antrag der Koalitionsfraktionen CDU/CSU und SPD (21/9865(Dokument, öffnet ein neues Fenster)), der am Donnerstag, 17. Dezember 2026, erstmals beraten wurde. Im Anschluss an…",
-      "parties": [
-        "CDU",
-        "CSU",
-        "SPD",
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-georgien-1244654"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "ts-spd-vorsitz-schwesig-102",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T18:30:17.534Z",
-      "scope": "DE-MV",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Manuela Schwesig - neuer Ton in der Koalition?",
-      "summary": "Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden.",
-      "parties": [
-        "SPD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-bundestag-mietrecht-aenderungen-100",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T12:52:34.852Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Bundestag verschärft Mietrecht",
-      "summary": "Der Gesetzentwurf der Bundesregierung will vor allem Schlupflöcher bei der Mietpreisbremse schließen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-glasfaserausbau-internet-mobilfunk-reform-100",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T12:48:15.598Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Beschleunigung des Glasfaserausbaus beschlossen",
-      "summary": "Schnelleres Internet für Deutschland: Der Bundestag hat eine Reform beschlossen, die den Ausbau von Glasfaser und Mobilfunk beschleunigen soll.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-schutz-syrer-abschaffung-100",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T12:38:59.192Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Regierung will mehr Syrern den Schutz aberkennen",
-      "summary": "Die Bundesregierung will künftig den Schutzstatus von syrischen Frauen und Familien überprüfen lassen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-afd-verbot-antrag-102",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T11:23:16.163Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
-      "summary": "Der Bundesrat befasst sich morgen mit einer Initiative zur Prüfung der Voraussetzungen eines AfD-Verbotsantrags.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T10:07:42.421Z",
-      "scope": "DE-BE",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Ex-Minister Scheuer wegen Falschaussage verurteilt",
-      "summary": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-pflegebeduerftige-anzahl-gestiegen-100",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T09:34:13.478Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Soziales",
-      "status": "Aktuell",
-      "title": "Zahl der Pflegebedürftigen stark gestiegen",
-      "summary": "Laut Statistischem Bundesamt waren Ende 2025 etwa 6,4 Millionen Menschen auf Pflege angewiesen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesrat-0-2026-12-13",
-      "date": "13. Dez 2026",
-      "isoDate": "2026-12-13T23:00:00.000Z",
+      "isoDate": "2026-12-17T23:00:00.000Z",
       "scope": "BUND",
       "institution": "Bundesrat",
       "category": "Parlament",
       "status": "Mitteilung",
-      "title": "18.12.2026 | Pflegereform",
+      "title": "18.12.2026 | Spritpreisbremse, Pflegereform, EEG-Novelle und Umgang mit der AfD",
       "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [],
+      "parties": [
+        "AFD"
+      ],
       "sources": [
         {
           "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/50.html#top-50"
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
         }
       ],
       "origin": "bundesrat"
     },
     {
-      "id": "rss-bundesrat-1-2026-12-13",
-      "date": "13. Dez 2026",
-      "isoDate": "2026-12-13T23:00:00.000Z",
+      "id": "rss-bundesrat-1-2026-12-17",
+      "date": "17. Dez 2026",
+      "isoDate": "2026-12-17T23:00:00.000Z",
       "scope": "BUND",
       "institution": "Bundesrat",
       "category": "Parlament",
       "status": "Mitteilung",
-      "title": "18.12.2026 | Erneuerbare Energien",
+      "title": "18.12.2026 | Bundesrat stimmt Reform der Fahrschulausbildung zu",
       "summary": "Offizielle Mitteilung von Bundesrat.",
       "parties": [],
       "sources": [
         {
           "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/58.html#top-58"
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/42.html#top-42"
+        }
+      ],
+      "origin": "bundesrat"
+    },
+    {
+      "id": "rss-bundesrat-2-2026-12-17",
+      "date": "17. Dez 2026",
+      "isoDate": "2026-12-17T23:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesrat",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Bundesrat bringt Gesetzentwurf zu Vertrauenspersonen in familienrechtlichen Verfahren auf den Weg",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesrat",
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/20.html#top-20"
         }
       ],
       "origin": "bundesrat"
