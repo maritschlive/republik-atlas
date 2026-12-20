@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T10:25:25.968Z",
-  "updatedAtLabel": "19. Dez 2026, 10:25 Uhr",
+  "updatedAt": "2026-12-20T10:31:45.727Z",
+  "updatedAtLabel": "20. Dez 2026, 10:31 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -28,6 +28,48 @@
     }
   ],
   "items": [
+    {
+      "id": "ts-bahn-bilger-ticketschranke-100",
+      "date": "20. Dez 2026",
+      "isoDate": "2026-12-20T09:57:16.014Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Verkehr",
+      "status": "Aktuell",
+      "title": "Zugang zur Bahn mit Ticketschranke?",
+      "summary": "Bundesverkehrsminister Steffen Bilger (CDU) will Ticketschranken an deutschen Bahnhöfen testen.",
+      "parties": [
+        "CDU"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-spd-spitze-personal-100",
+      "date": "19. Dez 2026",
+      "isoDate": "2026-12-19T16:08:54.286Z",
+      "scope": "DE-MV",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "So soll die künftige SPD-Führung aussehen",
+      "summary": "Wer soll künftig hinter der SPD-Spitze aus Schwesig und Heil stehen? Ein Personalpaket wurde geschnürt.",
+      "parties": [
+        "SPD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
     {
       "id": "ts-tschentscher-afd-tagesthemen-100",
       "date": "18. Dez 2026",
@@ -464,27 +506,6 @@
       "origin": "tagesschau"
     },
     {
-      "id": "ts-bundesrat-afd-gegenvorschlag-dobrindt-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T09:49:53.393Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Dobrindt will Richtergremium statt Arbeitsgruppe",
-      "summary": "Zehn Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD einsetzen.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
       "id": "rss-bundestag-5-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T09:10:00.000Z",
@@ -531,25 +552,6 @@
         }
       ],
       "origin": "bundestag"
-    },
-    {
-      "id": "ts-rentenausgleich-scheidung-bundestag-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T03:51:55.386Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Bundestag schließt Lücke bei Rentenausgleich",
-      "summary": "Zukünftig werden auch nachträgliche Korrekturen berücksichtigt.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html"
-        }
-      ],
-      "origin": "tagesschau"
     },
     {
       "id": "rss-bundesrat-0-2026-12-17",
