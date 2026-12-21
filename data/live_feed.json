@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T10:31:45.727Z",
-  "updatedAtLabel": "20. Dez 2026, 10:31 Uhr",
+  "updatedAt": "2026-12-21T12:31:05.890Z",
+  "updatedAtLabel": "21. Dez 2026, 12:31 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -28,6 +28,104 @@
     }
   ],
   "items": [
+    {
+      "id": "ts-pruefung-afd-verbot-debatte-100",
+      "date": "21. Dez 2026",
+      "isoDate": "2026-12-21T11:40:50.550Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "SPD für Kompromiss bei AfD-Verbotsprüfung",
+      "summary": "Die SPD beharrt auf einer Bund-Länder-Arbeitsgruppe - bringt nun aber eine Kompromisslösung ins Gespräch.",
+      "parties": [
+        "SPD",
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-0-2026-12-21",
+      "date": "21. Dez 2026",
+      "isoDate": "2026-12-21T09:15:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Bezugsdauer wieder zwölf Monate",
+      "summary": "Ab 1. Januar 2027 gilt für Kurzarbeitergeld wieder die gesetzliche Bezugsdauer von zwölf Monaten. Die Verordnung zur Verlängerung der maximalen Bezugsdauer auf 24 Monate läuft Ende 2026 aus.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/bezugsdauer-kurzarbeitergeld-2326616"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-1-2026-12-21",
+      "date": "21. Dez 2026",
+      "isoDate": "2026-12-21T08:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Deutschland steht in tiefer Freundschaft an der Seite Israels",
+      "summary": "Der Waffenstillstand in Gaza stabilisiert sich. Jetzt muss es gelingen, die zweite Phase des Friedensplans zu verwirklichen. Deutschland tritt für Israel ein – und wird sich weiter einbringen, damit der Weg zum dauerhaften Frieden gelingt.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/unterstuetzung-israel-2228198"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "ts-steuerreform-bundesregierung-100",
+      "date": "21. Dez 2026",
+      "isoDate": "2026-12-21T03:21:00.475Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Soziales",
+      "status": "Aktuell",
+      "title": "Warum die Steuerreform nicht vor Weihnachten kommt",
+      "summary": "Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-afd-juden-antisemitismus-knobloch-weidel-100",
+      "date": "20. Dez 2026",
+      "isoDate": "2026-12-20T14:15:49.604Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Zwischen Schutzversprechen und \"Schuldkult\"",
+      "summary": "Kann eine Partei, der antisemitische Rhetorik vorgeworfen werden, Schutzmacht für Juden in Deutschland sein?",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
     {
       "id": "ts-bahn-bilger-ticketschranke-100",
       "date": "20. Dez 2026",
@@ -172,7 +270,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-0-2026-12-18",
+      "id": "rss-bundesregierung-2-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T16:23:07.000Z",
       "scope": "BUND",
@@ -214,7 +312,26 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-1-2026-12-18",
+      "id": "rss-bundesregierung-3-2026-12-18",
+      "date": "18. Dez 2026",
+      "isoDate": "2026-12-18T15:30:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Wirtschaft",
+      "status": "Mitteilung",
+      "title": "Für weniger Bürokratie in der Landwirtschaft",
+      "summary": "Der Bundesrat hat eine Vielzahl von Maßnahmen beschlossen, die im Agrarbereich Unternehmen und Verwaltung von Bürokratie entlasten. Abläufe werden optimiert, die Rechtsklarheit verbessert und Meldepflichten abgeschafft.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/buerokratieabbau-landwirtschaft-2447042"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-4-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T13:51:00.000Z",
       "scope": "BUND",
@@ -233,7 +350,7 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "rss-bundesregierung-2-2026-12-18",
+      "id": "rss-bundesregierung-5-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T13:13:18.000Z",
       "scope": "BUND",
@@ -247,25 +364,6 @@
         {
           "label": "Bundesregierung",
           "url": "https://www.bundesregierung.de/breg-de/aktuelles/regelbedarfsermittlungsgesetz-2466226"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-3-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T12:43:51.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Gegen missbräuchliche Preisaufschläge",
-      "summary": "Hohe Spritpreise im Zuge der Nahost-Krise belasten viele. Daher will die Bundesregierung ab Januar 2027 befristet Höchstpreise für Benzin und Diesel festlegen. Bundestag und Bundesrat haben der Regelung für den krisenbedingten Spritpreisdeckel zugestimmt.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/spritpreisdeckel-beschlossen-2463468"
         }
       ],
       "origin": "bundesregierung"
@@ -316,65 +414,6 @@
       "origin": "tagesschau"
     },
     {
-      "id": "ts-faq-afd-verbot-bundesrat-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T12:25:31.921Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Wann kann man eine Partei verbieten?",
-      "summary": "Eine Option bei den Beratungen der Bund-Länder-Arbeitsgruppe: Ein AfD-Verbotsverfahren. Was wären die Voraussetzungen?",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-bundestag-ip-adressdatenspeicherung-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T12:21:59.584Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Bundestag beschließt Speicherpflicht für IP-Adressen",
-      "summary": "Seit Jahren streitet die Politik über die Vorratsdatenspeicherung. Jetzt wurde eine neue Regelung beschlossen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-4-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T12:15:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Haushalt",
-      "status": "Mitteilung",
-      "title": "Mehr Unterstützung für den Mittelstand und Startups",
-      "summary": "Junge Unternehmen sind oft strukturell benachteiligt, wenn es um Zugang zu Kapital geht. Die Bundesregierung fördert daher besonders diese Unternehmen mit Mitteln aus dem ERP-Sondervermögen. Im Jahr 2027 steigt das Fördervolumen auf zwölf Milliarden Euro.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/mittelstand-bundesregierung-2449296"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
       "id": "rss-bundestag-1-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T12:05:00.000Z",
@@ -394,25 +433,6 @@
         }
       ],
       "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundesregierung-5-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T12:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Sicherheit",
-      "status": "Mitteilung",
-      "title": "Nachrichtendienstrecht wird reformiert",
-      "summary": "Ein handlungsfähiger Staat ist die Grundlage für Sicherheit, Stabilität und Wohlstand. Warum dies wichtig ist, erfahren Sie in den Fragen und Antworten.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/bnd-nachrichtendienste-reform-2449400"
-        }
-      ],
-      "origin": "bundesregierung"
     },
     {
       "id": "rss-bundestag-2-2026-12-18",
@@ -485,25 +505,6 @@
         }
       ],
       "origin": "bundestag"
-    },
-    {
-      "id": "ts-bundesrat-spritpreisdeckel-zustimmung-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T10:23:08.065Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Bundesrat beschließt Spritpreisdeckel",
-      "summary": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html"
-        }
-      ],
-      "origin": "tagesschau"
     },
     {
       "id": "rss-bundestag-5-2026-12-18",
