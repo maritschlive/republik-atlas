@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T12:21:04.491Z",
-  "updatedAtLabel": "22. Dez 2026, 12:21 Uhr",
+  "updatedAt": "2026-12-23T11:56:48.266Z",
+  "updatedAtLabel": "23. Dez 2026, 11:56 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -19,7 +19,7 @@
       "label": "Bundesrat",
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "This operation was aborted"
     },
     {
       "key": "bundesregierung",
@@ -30,7 +30,163 @@
   ],
   "items": [
     {
-      "id": "rss-bundesregierung-0-2026-12-22",
+      "id": "rss-bundesregierung-0-2026-12-23",
+      "date": "23. Dez 2026",
+      "isoDate": "2026-12-23T12:15:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Haushalt",
+      "status": "Mitteilung",
+      "title": "Mehr Unterstützung für den Mittelstand und Startups",
+      "summary": "Junge Unternehmen sind oft strukturell benachteiligt, wenn es um Zugang zu Kapital geht. Die Bundesregierung fördert daher besonders diese Unternehmen mit Mitteln aus dem ERP-Sondervermögen. Im Jahr 2027 steigt das Fördervolumen auf zwölf Milliarden Euro.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/mittelstand-bundesregierung-2449296"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-1-2026-12-23",
+      "date": "23. Dez 2026",
+      "isoDate": "2026-12-23T10:36:26.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Sicherheit",
+      "status": "Mitteilung",
+      "title": "Zoll kann stärker gegen Finanzkriminalität vorgehen",
+      "summary": "Die Bundesregierung geht einen weiteren Schritt im Kampf gegen Finanzkriminalität. Mit einem Gesetz zur Neuaufstellung und Ausweitung der Befugnisse des Zolls setzt die Bundesregierung einen zentralen Teil ihres Aktionsplans Organisierte Kriminalität um.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/zollfinanzgerechtigkeitsgesetz-2449398"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-2-2026-12-23",
+      "date": "23. Dez 2026",
+      "isoDate": "2026-12-23T10:30:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Klima & Energie",
+      "status": "Mitteilung",
+      "title": "Energiepolitik: Planbar, effizient und sicher",
+      "summary": "Mit der EEG-Novelle und dem Netzanschlusspaket will die Bundesregierung die Energiewende kosteneffizient und pragmatisch zum Erfolg führen. Energie soll auch künftig bezahlbar und die Versorgung sicher sein. Lesen Sie hier die wichtigsten Informationen.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-3-2026-12-23",
+      "date": "23. Dez 2026",
+      "isoDate": "2026-12-23T09:17:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Verwaltung",
+      "status": "Mitteilung",
+      "title": "Digitale Belege statt Papierbons",
+      "summary": "Die Pflicht zur Ausgabe von Kassenbelegen aus Papier soll ab 2028 wegfallen. Stattdessen sollen Belege digital bereitgestellt werden. Darüber hinaus sieht die Bundesregierung weitere Maßnahmen gegen Steuerhinterziehung vor.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/abschaffung-bonpflicht-2453568"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "ts-bundesverfassungsgericht-elternunterhalt-100",
+      "date": "22. Dez 2026",
+      "isoDate": "2026-12-22T18:54:11.731Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Kommunen müssen weiter einspringen",
+      "summary": "Der Bund hatte 2020 ein Gesetz beschlossen, das Angehörige von Pflegebedürftigen finanziell entlastet.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-afd-verbotsverfahren-merz-kritik-100",
+      "date": "22. Dez 2026",
+      "isoDate": "2026-12-22T17:55:17.216Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Unverständnis nach Absage von Merz",
+      "summary": "Für sein \"Nein\" an eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens erntet Merz deutliche Kritik.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-afd-verbotsverfahren-merz-bund-laender-100",
+      "date": "22. Dez 2026",
+      "isoDate": "2026-12-22T16:39:52.753Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
+      "summary": "Kanzler Merz stellt sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-4-2026-12-22",
+      "date": "22. Dez 2026",
+      "isoDate": "2026-12-22T13:30:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Für schnelleren und kosteneffizienten Stromnetz-Ausbau",
+      "summary": "Leistungsfähige Stromnetze sind zentral für eine sichere und bezahlbare Energieversorgung. Die Bundesregierung hat wichtige Ausbauvorhaben für die großen Stromleitungen in die Planung aufgenommen. Wo möglich, sollen Freileitungen gebaut werden.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/ausbau-stromnetze-2426546"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-5-2026-12-22",
       "date": "22. Dez 2026",
       "isoDate": "2026-12-22T11:45:00.000Z",
       "scope": "BUND",
@@ -111,63 +267,6 @@
         }
       ],
       "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-1-2026-12-21",
-      "date": "21. Dez 2026",
-      "isoDate": "2026-12-21T11:30:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Vermittlung in Arbeit wird gestärkt",
-      "summary": "Die Arbeitsvermittlung soll moderner, Antragsverfahren sollen digitaler werden. Die Bundesagentur für Arbeit erhält Instrumente, die den direkten Wechsel von Job zu Job erleichtern. Der Bundesrat hat das Vorhaben der Bundesregierung gebilligt.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-arbeitsvermittlung-digital-2446664"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-2-2026-12-21",
-      "date": "21. Dez 2026",
-      "isoDate": "2026-12-21T09:15:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Bezugsdauer wieder zwölf Monate",
-      "summary": "Ab 1. Januar 2027 gilt für Kurzarbeitergeld wieder die gesetzliche Bezugsdauer von zwölf Monaten. Die Verordnung zur Verlängerung der maximalen Bezugsdauer auf 24 Monate läuft Ende 2026 aus.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/bezugsdauer-kurzarbeitergeld-2326616"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-3-2026-12-21",
-      "date": "21. Dez 2026",
-      "isoDate": "2026-12-21T08:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Deutschland steht in tiefer Freundschaft an der Seite Israels",
-      "summary": "Der Waffenstillstand in Gaza stabilisiert sich. Jetzt muss es gelingen, die zweite Phase des Friedensplans zu verwirklichen. Deutschland tritt für Israel ein – und wird sich weiter einbringen, damit der Weg zum dauerhaften Frieden gelingt.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/unterstuetzung-israel-2228198"
-        }
-      ],
-      "origin": "bundesregierung"
     },
     {
       "id": "ts-steuerreform-bundesregierung-100",
@@ -290,103 +389,6 @@
         }
       ],
       "origin": "tagesschau"
-    },
-    {
-      "id": "ts-aigner-kandidatur-bundespraesidentin-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T18:53:05.216Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Aigner offiziell als Bundespräsidentin vorgeschlagen",
-      "summary": "Die Bundesversammlung kommt am 30. Januar zusammen. Aigners Wahl gilt als sicher.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-afd-pruefverfahren-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T17:54:31.128Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Lebhafte Debatte - klares Ergebnis",
-      "summary": "Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-bundesrat-pflege-organspende-zuckersteuer-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T16:33:43.997Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Was der Bundesrat noch gebilligt hat",
-      "summary": "Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-4-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T16:23:07.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Finanzielle Gerechtigkeit nach Scheidung im Alter stärken",
-      "summary": "Die Bundesregierung will die Regelungen zum Versorgungsausgleich nach Scheidungen reformieren, um eine faire Aufteilung von Ansprüchen zu erreichen. Die entsprechenden Regelungen hat der Bundestag nun beschlossen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/versorgungsausgleichsgesetz-2422574"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-5-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T15:30:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Wirtschaft",
-      "status": "Mitteilung",
-      "title": "Für weniger Bürokratie in der Landwirtschaft",
-      "summary": "Der Bundesrat hat eine Vielzahl von Maßnahmen beschlossen, die im Agrarbereich Unternehmen und Verwaltung von Bürokratie entlasten. Abläufe werden optimiert, die Rechtsklarheit verbessert und Meldepflichten abgeschafft.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/buerokratieabbau-landwirtschaft-2447042"
-        }
-      ],
-      "origin": "bundesregierung"
     },
     {
       "id": "rss-bundestag-0-2026-12-18",
