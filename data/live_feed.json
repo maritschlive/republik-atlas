@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T12:02:12.273Z",
-  "updatedAtLabel": "24. Dez 2026, 12:02 Uhr",
+  "updatedAt": "2026-12-25T11:53:33.603Z",
+  "updatedAtLabel": "25. Dez 2026, 11:53 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -29,9 +29,28 @@
   ],
   "items": [
     {
+      "id": "ts-schwarz-rot-reformen-bilanz-100",
+      "date": "25. Dez 2026",
+      "isoDate": "2026-12-25T08:23:47.969Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Soziales",
+      "status": "Aktuell",
+      "title": "Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+      "summary": "Zum Jahresende zieht auch die Bundesregierung Bilanz. Bei welchen Projekten kam die Koalition voran - und wo nicht?",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
       "id": "ts-richterbund-kritik-personalie-cassel-100",
       "date": "24. Dez 2026",
-      "isoDate": "2026-12-24T09:39:57.959Z",
+      "isoDate": "2026-12-24T19:26:32.389Z",
       "scope": "BUND",
       "institution": "ARD Tagesschau (Inland)",
       "category": "Parlament",
@@ -124,6 +143,29 @@
         }
       ],
       "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundestag-0-2026-12-23",
+      "date": "23. Dez 2026",
+      "isoDate": "2026-12-23T08:14:28.000Z",
+      "scope": "DE-SN",
+      "institution": "Deutscher Bundestag",
+      "category": "Sicherheit",
+      "status": "Mitteilung",
+      "title": "Lars Rohwer hilft Deutsch-Kubaner aus Willkür-Haft zurück in die Freiheit",
+      "summary": "Der Bundestagsabgeordnete Lars Rohwer (CDU/CSU) hat sich im Rahmen des PsP-Programms (Parlamentarier schützen Parlamentarier) des Menschenrechtsausschusses erfolgreich für den jahrelang auf Kuba inhaftierten Deutsch-Kubaner Luis Frómeta Compte eingesetzt. Kürzlich durfte dieser ausreisen. …",
+      "parties": [
+        "CDU",
+        "CSU",
+        "GRUENE"
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw52-psp-rohwer-1246952"
+        }
+      ],
+      "origin": "bundestag"
     },
     {
       "id": "ts-bundesverfassungsgericht-elternunterhalt-100",
@@ -388,28 +430,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "ts-tschentscher-afd-tagesthemen-100",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T23:02:23.306Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "\"Ein starkes Signal an Dobrindt und die Regierung\"",
-      "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundestag-0-2026-12-18",
+      "id": "rss-bundestag-1-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T12:40:00.000Z",
       "scope": "BUND",
@@ -433,7 +454,7 @@
       "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-1-2026-12-18",
+      "id": "rss-bundestag-2-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T12:05:00.000Z",
       "scope": "BUND",
@@ -454,7 +475,7 @@
       "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-2-2026-12-18",
+      "id": "rss-bundestag-3-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T11:30:00.000Z",
       "scope": "BUND",
@@ -478,7 +499,7 @@
       "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-3-2026-12-18",
+      "id": "rss-bundestag-4-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T11:20:00.000Z",
       "scope": "BUND",
@@ -502,7 +523,7 @@
       "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-4-2026-12-18",
+      "id": "rss-bundestag-5-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T10:55:00.000Z",
       "scope": "BUND",
@@ -526,7 +547,7 @@
       "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-5-2026-12-18",
+      "id": "rss-bundestag-6-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T09:10:00.000Z",
       "scope": "BUND",
@@ -550,7 +571,7 @@
       "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-6-2026-12-18",
+      "id": "rss-bundestag-7-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T08:00:00.000Z",
       "scope": "BUND",
@@ -590,25 +611,6 @@
         {
           "label": "Bundesrat",
           "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
-        }
-      ],
-      "origin": "bundesrat"
-    },
-    {
-      "id": "rss-bundesrat-2-2026-12-17",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | Bundesrat bringt Gesetzentwurf zu Vertrauenspersonen in familienrechtlichen Verfahren auf den Weg",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/20.html#top-20"
         }
       ],
       "origin": "bundesrat"
