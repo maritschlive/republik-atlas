@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T11:23:54.029Z",
-  "updatedAtLabel": "26. Dez 2026, 11:23 Uhr",
+  "updatedAt": "2026-12-27T11:31:57.163Z",
+  "updatedAtLabel": "27. Dez 2026, 11:31 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -17,8 +17,9 @@
     {
       "key": "bundesrat",
       "label": "Bundesrat",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "key": "bundesregierung",
@@ -286,25 +287,6 @@
         }
       ],
       "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesrat-0-2026-12-21",
-      "date": "21. Dez 2026",
-      "isoDate": "2026-12-21T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | Führerscheinreform: Bundesrat stimmt Modernisierung der Fahrschulausbildung mit Maßgaben zu",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/42.html#top-42"
-        }
-      ],
-      "origin": "bundesrat"
     },
     {
       "id": "ts-afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100",
@@ -593,27 +575,6 @@
         }
       ],
       "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundesrat-1-2026-12-17",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | Spritpreisbremse, Pflegereform, EEG-Novelle und Umgang mit der AfD",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
-        }
-      ],
-      "origin": "bundesrat"
     }
   ]
 }
