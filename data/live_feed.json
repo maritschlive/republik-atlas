@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T13:49:55.442Z",
-  "updatedAtLabel": "28. Dez 2026, 13:49 Uhr",
+  "updatedAt": "2026-12-29T13:14:53.727Z",
+  "updatedAtLabel": "29. Dez 2026, 13:14 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -29,7 +29,125 @@
   ],
   "items": [
     {
-      "id": "rss-bundesregierung-0-2026-12-28",
+      "id": "ts-spd-wiese-geheime-kanzlerwahl-100",
+      "date": "29. Dez 2026",
+      "isoDate": "2026-12-29T12:03:54.966Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Wiese will geheime Kanzlerwahl abschaffen",
+      "summary": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Nun kommt ein Vorstoß aus der SPD, das zu ändern.",
+      "parties": [
+        "SPD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-0-2026-12-29",
+      "date": "29. Dez 2026",
+      "isoDate": "2026-12-29T08:46:39.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Jubiläum für Bulgarien und Rumänien",
+      "summary": "Bulgarien und Rumänien sind seit dem 1. Januar 2007 Teil der EU – und zeugen von einer erfolgreichen EU-Osterweiterung. Was hat sich in den letzten 20 Jahren geändert? Und wie steht es um die weiteren EU-Beitrittskandidaten? Antworten auf die wichtigsten Fragen.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/20-jahre-eu-bul-rou-2467602"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "ts-bsw-kujat-bundespraesident-100",
+      "date": "29. Dez 2026",
+      "isoDate": "2026-12-29T07:58:31.191Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "BSW schickt Ex-General Kujat ins Rennen",
+      "summary": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten im Februar: Harald Kujat",
+      "parties": [
+        "BSW"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-1-2026-12-29",
+      "date": "29. Dez 2026",
+      "isoDate": "2026-12-29T07:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Vorteile für E-Autos werden ausgeweitet",
+      "summary": "Durch das Elektromobilitätsgesetz haben Nutzerinnen und Nutzer von E-Fahrzeugen Vorteile wie die Nutzung von Busspuren oder eigenen, gebührenfreien Parkplätzen. Die Bundesregierung will diese Möglichkeiten verlängern, teilweise entfristen und ausweiten.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/elektromobilitaetsgesetz-2448642"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-2-2026-12-29",
+      "date": "29. Dez 2026",
+      "isoDate": "2026-12-29T07:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Zuckergetränkesteuer soll Gesundheitssystem entlasten",
+      "summary": "Die Einführung einer Zuckergetränkesteuer ab 2028 soll den Zuckerkonsum und die dadurch verursachten Erkrankungen eindämmen. So sollen auch die Kosten im Gesundheitssystem sinken, was allen zugute kommt, die Beiträge zahlen.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-3-2026-12-29",
+      "date": "29. Dez 2026",
+      "isoDate": "2026-12-29T06:43:20.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Die EU-Wachstumsförderung",
+      "summary": "NextGenerationEU ist der Wiederaufbaufonds der EU und soll die Mitgliedsstaaten dabei unterstützen, die sozialen und wirtschaftlichen Folgen der Covid-19-Pandemie einzudämmen. Bis zum 31. Dezember 2026 müssen die letzten Mittel aus dem Fonds ausgezahlt sein.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/next-generation-eu-2467596"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-4-2026-12-28",
       "date": "28. Dez 2026",
       "isoDate": "2026-12-28T10:06:50.000Z",
       "scope": "BUND",
@@ -177,7 +295,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-1-2026-12-23",
+      "id": "rss-bundesregierung-5-2026-12-23",
       "date": "23. Dez 2026",
       "isoDate": "2026-12-23T12:15:00.000Z",
       "scope": "BUND",
@@ -191,63 +309,6 @@
         {
           "label": "Bundesregierung",
           "url": "https://www.bundesregierung.de/breg-de/aktuelles/mittelstand-bundesregierung-2449296"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-2-2026-12-23",
-      "date": "23. Dez 2026",
-      "isoDate": "2026-12-23T10:36:26.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Sicherheit",
-      "status": "Mitteilung",
-      "title": "Zoll kann stärker gegen Finanzkriminalität vorgehen",
-      "summary": "Die Bundesregierung geht einen weiteren Schritt im Kampf gegen Finanzkriminalität. Mit einem Gesetz zur Neuaufstellung und Ausweitung der Befugnisse des Zolls setzt die Bundesregierung einen zentralen Teil ihres Aktionsplans Organisierte Kriminalität um.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/zollfinanzgerechtigkeitsgesetz-2449398"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-3-2026-12-23",
-      "date": "23. Dez 2026",
-      "isoDate": "2026-12-23T10:30:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Klima & Energie",
-      "status": "Mitteilung",
-      "title": "Energiepolitik: Planbar, effizient und sicher",
-      "summary": "Mit der EEG-Novelle und dem Netzanschlusspaket will die Bundesregierung die Energiewende kosteneffizient und pragmatisch zum Erfolg führen. Energie soll auch künftig bezahlbar und die Versorgung sicher sein. Lesen Sie hier die wichtigsten Informationen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-4-2026-12-23",
-      "date": "23. Dez 2026",
-      "isoDate": "2026-12-23T09:17:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Verwaltung",
-      "status": "Mitteilung",
-      "title": "Digitale Belege statt Papierbons",
-      "summary": "Die Pflicht zur Ausgabe von Kassenbelegen aus Papier soll ab 2028 wegfallen. Stattdessen sollen Belege digital bereitgestellt werden. Darüber hinaus sieht die Bundesregierung weitere Maßnahmen gegen Steuerhinterziehung vor.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/abschaffung-bonpflicht-2453568"
         }
       ],
       "origin": "bundesregierung"
@@ -335,25 +396,6 @@
         }
       ],
       "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-5-2026-12-22",
-      "date": "22. Dez 2026",
-      "isoDate": "2026-12-22T13:30:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Für schnelleren und kosteneffizienten Stromnetz-Ausbau",
-      "summary": "Leistungsfähige Stromnetze sind zentral für eine sichere und bezahlbare Energieversorgung. Die Bundesregierung hat wichtige Ausbauvorhaben für die großen Stromleitungen in die Planung aufgenommen. Wo möglich, sollen Freileitungen gebaut werden.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/ausbau-stromnetze-2426546"
-        }
-      ],
-      "origin": "bundesregierung"
     },
     {
       "id": "ts-afd-verbotsverfahren-reaktionen-merz-100",
@@ -494,48 +536,6 @@
         {
           "label": "Tagesschau.de",
           "url": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-bahn-bilger-ticketschranke-100",
-      "date": "20. Dez 2026",
-      "isoDate": "2026-12-20T09:57:16.014Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Verkehr",
-      "status": "Aktuell",
-      "title": "Zugang zur Bahn mit Ticketschranke?",
-      "summary": "Bundesverkehrsminister Steffen Bilger (CDU) will Ticketschranken an deutschen Bahnhöfen testen.",
-      "parties": [
-        "CDU"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-spd-spitze-personal-100",
-      "date": "19. Dez 2026",
-      "isoDate": "2026-12-19T16:08:54.286Z",
-      "scope": "DE-MV",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "So soll die künftige SPD-Führung aussehen",
-      "summary": "Wer soll künftig hinter der SPD-Spitze aus Schwesig und Heil stehen? Ein Personalpaket wurde geschnürt.",
-      "parties": [
-        "SPD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html"
         }
       ],
       "origin": "tagesschau"
