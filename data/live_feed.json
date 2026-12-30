@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T13:14:53.727Z",
-  "updatedAtLabel": "29. Dez 2026, 13:14 Uhr",
+  "updatedAt": "2026-12-30T12:28:36.067Z",
+  "updatedAtLabel": "30. Dez 2026, 12:28 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
@@ -17,8 +17,9 @@
     {
       "key": "bundesrat",
       "label": "Bundesrat",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "key": "bundesregierung",
@@ -28,6 +29,85 @@
     }
   ],
   "items": [
+    {
+      "id": "rss-bundesregierung-0-2026-12-30",
+      "date": "30. Dez 2026",
+      "isoDate": "2026-12-30T11:20:45.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Soziales",
+      "status": "Mitteilung",
+      "title": "Private Altersvorsorge wird attraktiver",
+      "summary": "Die private Altersvorsorge wird grundlegend reformiert. Sie bietet höhere Flexibilität und bessere Renditechancen – und löst die Riester-Rente ab. Welche Änderungen vorgesehen sind und was dies für Sparerinnen und Sparer bedeutet. Die Fragen und Antworten im Überblick.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "ts-cdu-dilemma-ausbilck-2027-100",
+      "date": "30. Dez 2026",
+      "isoDate": "2026-12-30T09:23:36.138Z",
+      "scope": "DE-ST",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Wie die AfD die Merz-CDU verändert",
+      "summary": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko.",
+      "parties": [
+        "CDU",
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-1-2026-12-30",
+      "date": "30. Dez 2026",
+      "isoDate": "2026-12-30T07:30:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Umsetzung der EU-Entwaldungsverordnung",
+      "summary": "Bis zu 90 Prozent der weltweiten Entwaldung gehen auf Rodungen für die Landwirtschaft zurück. Die EU-Entwaldungsverordnung steuert dem entgegen. Nun ist die nationale Umsetzung in Kraft getreten.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/eu-entwaldungsverordnung-2449430"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-2-2026-12-29",
+      "date": "29. Dez 2026",
+      "isoDate": "2026-12-29T12:43:51.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Gegen missbräuchliche Preisaufschläge",
+      "summary": "Hohe Spritpreise im Zuge der Nahost-Krise belasten viele. Daher legt die Bundesregierung ab Januar 2027 befristet Höchstpreise für Benzin und Diesel fest. Das soll missbräuchliche Preisaufschläge an der Zapfsäule unterbinden.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/spritpreisdeckel-beschlossen-2463468"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
     {
       "id": "ts-spd-wiese-geheime-kanzlerwahl-100",
       "date": "29. Dez 2026",
@@ -50,7 +130,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-0-2026-12-29",
+      "id": "rss-bundesregierung-3-2026-12-29",
       "date": "29. Dez 2026",
       "isoDate": "2026-12-29T08:46:39.000Z",
       "scope": "BUND",
@@ -90,7 +170,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-1-2026-12-29",
+      "id": "rss-bundesregierung-4-2026-12-29",
       "date": "29. Dez 2026",
       "isoDate": "2026-12-29T07:00:00.000Z",
       "scope": "BUND",
@@ -109,7 +189,7 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "rss-bundesregierung-2-2026-12-29",
+      "id": "rss-bundesregierung-5-2026-12-29",
       "date": "29. Dez 2026",
       "isoDate": "2026-12-29T07:00:00.000Z",
       "scope": "BUND",
@@ -128,45 +208,28 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "rss-bundesregierung-3-2026-12-29",
-      "date": "29. Dez 2026",
-      "isoDate": "2026-12-29T06:43:20.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Die EU-Wachstumsförderung",
-      "summary": "NextGenerationEU ist der Wiederaufbaufonds der EU und soll die Mitgliedsstaaten dabei unterstützen, die sozialen und wirtschaftlichen Folgen der Covid-19-Pandemie einzudämmen. Bis zum 31. Dezember 2026 müssen die letzten Mittel aus dem Fonds ausgezahlt sein.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/next-generation-eu-2467596"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-4-2026-12-28",
+      "id": "rss-bundestag-0-2026-12-28",
       "date": "28. Dez 2026",
-      "isoDate": "2026-12-28T10:06:50.000Z",
+      "isoDate": "2026-12-28T11:19:15.000Z",
       "scope": "BUND",
-      "institution": "Bundesregierung",
+      "institution": "Deutscher Bundestag",
       "category": "Sicherheit",
       "status": "Mitteilung",
-      "title": "Was ist neu im Januar 2027?",
-      "summary": "Mehr Mindestlohn, weniger Stromkosten und neue digitale Angebote: Viele Neuerungen betreffen den Alltag der Menschen. Weitere Schwerpunkte sind Investitionen, eine gute Altersvorsorge, eine stabile Kranken- und Pflegeversicherung sowie die Stärkung der inneren Sicherheit.",
-      "parties": [],
+      "title": "Deborah Düring hat Paten­schaft für Yirley Velasco aus Kolumbien übernommen",
+      "summary": "Die Bundestagsabgeordnete Deborah Düring (Bündnis 90/Die Grünen) setzt sich mit einer Patenschaft im Rahmen des Programms „Parlamentarier schützen Parlamentarier“ (PsP) für die Menschenrechtsaktivistin Yirley Velasco aus Kolumbien ein. Kampf gegen sexualisierte Gewalt und für Frieden Yirle…",
+      "parties": [
+        "GRUENE"
+      ],
       "sources": [
         {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+          "label": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/kw03-psp-duering-1245256"
         }
       ],
-      "origin": "bundesregierung"
+      "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-0-2026-12-28",
+      "id": "rss-bundestag-1-2026-12-28",
       "date": "28. Dez 2026",
       "isoDate": "2026-12-28T09:58:07.000Z",
       "scope": "DE-ST",
@@ -187,7 +250,7 @@
       "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-1-2026-12-28",
+      "id": "rss-bundestag-2-2026-12-28",
       "date": "28. Dez 2026",
       "isoDate": "2026-12-28T09:57:51.000Z",
       "scope": "DE-ST",
@@ -208,7 +271,7 @@
       "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-2-2026-12-28",
+      "id": "rss-bundestag-3-2026-12-28",
       "date": "28. Dez 2026",
       "isoDate": "2026-12-28T09:57:21.000Z",
       "scope": "DE-ST",
@@ -232,7 +295,7 @@
       "origin": "bundestag"
     },
     {
-      "id": "rss-bundestag-3-2026-12-28",
+      "id": "rss-bundestag-4-2026-12-28",
       "date": "28. Dez 2026",
       "isoDate": "2026-12-28T09:57:03.000Z",
       "scope": "BUND",
@@ -295,26 +358,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-5-2026-12-23",
-      "date": "23. Dez 2026",
-      "isoDate": "2026-12-23T12:15:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Haushalt",
-      "status": "Mitteilung",
-      "title": "Mehr Unterstützung für den Mittelstand und Startups",
-      "summary": "Junge Unternehmen sind oft strukturell benachteiligt, wenn es um Zugang zu Kapital geht. Die Bundesregierung fördert daher besonders diese Unternehmen mit Mitteln aus dem ERP-Sondervermögen. Im Jahr 2027 steigt das Fördervolumen auf zwölf Milliarden Euro.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/mittelstand-bundesregierung-2449296"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundestag-4-2026-12-23",
+      "id": "rss-bundestag-5-2026-12-23",
       "date": "23. Dez 2026",
       "isoDate": "2026-12-23T08:14:28.000Z",
       "scope": "DE-SN",
@@ -419,25 +463,6 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesrat-0-2026-12-21",
-      "date": "21. Dez 2026",
-      "isoDate": "2026-12-21T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | Führerscheinreform: Bundesrat stimmt Modernisierung der Fahrschulausbildung mit Maßgaben zu",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/42.html#top-42"
-        }
-      ],
-      "origin": "bundesrat"
-    },
-    {
       "id": "ts-afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100",
       "date": "21. Dez 2026",
       "isoDate": "2026-12-21T16:53:50.528Z",
@@ -481,7 +506,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundestag-5-2026-12-21",
+      "id": "rss-bundestag-6-2026-12-21",
       "date": "21. Dez 2026",
       "isoDate": "2026-12-21T09:01:23.000Z",
       "scope": "DE-RP",
@@ -522,26 +547,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "ts-afd-juden-antisemitismus-knobloch-weidel-100",
-      "date": "20. Dez 2026",
-      "isoDate": "2026-12-20T14:15:49.604Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Zwischen Schutzversprechen und \"Schuldkult\"",
-      "summary": "Kann eine Partei, der antisemitische Rhetorik vorgeworfen werden, Schutzmacht für Juden in Deutschland sein?",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundestag-6-2026-12-18",
+      "id": "rss-bundestag-7-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T12:40:00.000Z",
       "scope": "BUND",
@@ -563,48 +569,6 @@
         }
       ],
       "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundestag-7-2026-12-18",
-      "date": "18. Dez 2026",
-      "isoDate": "2026-12-18T12:05:00.000Z",
-      "scope": "BUND",
-      "institution": "Deutscher Bundestag",
-      "category": "Sicherheit",
-      "status": "Mitteilung",
-      "title": "Bundesweite Erfassung jugendlicher Intensiv- und Mehrfachtäter beraten",
-      "summary": "„Jugendliche Intensiv- und Mehrfachtäter bundesweit erfassen – Erkenntnisgrundlage verbessern und konsequentes Handeln ermöglichen“ lautet der Titel eines Antrags der AfD-Fraktion (21/9891(Dokument, öffnet ein neues Fenster)), den der Bundestag am Freitag, 18. Dezember 2026, erstmals debat…",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-jugendliche-taeter-1244662"
-        }
-      ],
-      "origin": "bundestag"
-    },
-    {
-      "id": "rss-bundesrat-1-2026-12-17",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | Spritpreisbremse, Pflegereform, EEG-Novelle und Umgang mit der AfD",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
-        }
-      ],
-      "origin": "bundesrat"
     }
   ]
 }
