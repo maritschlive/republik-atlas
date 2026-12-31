@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30T12:28:36.067Z",
-  "updatedAtLabel": "30. Dez 2026, 12:28 Uhr",
+  "updatedAt": "2026-12-31T12:50:20.093Z",
+  "updatedAtLabel": "31. Dez 2026, 12:50 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
       "label": "Tagesschau API",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "key": "bundestag",
@@ -17,9 +17,8 @@
     {
       "key": "bundesrat",
       "label": "Bundesrat",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 6
     },
     {
       "key": "bundesregierung",
@@ -30,7 +29,83 @@
   ],
   "items": [
     {
-      "id": "rss-bundesregierung-0-2026-12-30",
+      "id": "rss-bundesregierung-0-2026-12-31",
+      "date": "31. Dez 2026",
+      "isoDate": "2026-12-31T13:45:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Wirtschaft",
+      "status": "Mitteilung",
+      "title": "Weniger Bürokratie – mehr Energieeffizienz",
+      "summary": "Die Bundesregierung setzt die EU-Vorgaben für Energieeffizienz praxistauglich um. Mit einem neuen Gesetz sollen unnötige Auflagen und Berichtspflichten entfallen, wovon vor allem kleine und mittlere Unternehmen profitieren.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/energieeffizienz-weniger-buerokratie-2444838"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-1-2026-12-31",
+      "date": "31. Dez 2026",
+      "isoDate": "2026-12-31T10:06:50.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Sicherheit",
+      "status": "Mitteilung",
+      "title": "Was ist neu im Januar 2027?",
+      "summary": "Mehr Mindestlohn, weniger Stromkosten und neue digitale Angebote: Viele Neuerungen betreffen den Alltag der Menschen. Weitere Schwerpunkte sind Investitionen, eine gute Altersvorsorge, eine stabile Kranken- und Pflegeversicherung sowie die Stärkung der inneren Sicherheit.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "ts-neujahrsansprache-merz-100",
+      "date": "30. Dez 2026",
+      "isoDate": "2026-12-30T23:00:35.675Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "\"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+      "summary": "In seiner Neujahrsansprache ruft der Kanzler zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "ts-bundesregierung-kuba-102",
+      "date": "30. Dez 2026",
+      "isoDate": "2026-12-30T15:38:25.401Z",
+      "scope": "DE-BE",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Bundesregierung sieht keine völkerrechtliche Grundlage",
+      "summary": "Eine neue Stellungnahme macht deutlich, dass Berlin in dem US-Angriff einen Verstoß gegen das Völkerrecht sieht.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-2-2026-12-30",
       "date": "30. Dez 2026",
       "isoDate": "2026-12-30T11:20:45.000Z",
       "scope": "BUND",
@@ -71,7 +146,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-1-2026-12-30",
+      "id": "rss-bundesregierung-3-2026-12-30",
       "date": "30. Dez 2026",
       "isoDate": "2026-12-30T07:30:00.000Z",
       "scope": "BUND",
@@ -90,7 +165,7 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "rss-bundesregierung-2-2026-12-29",
+      "id": "rss-bundesregierung-4-2026-12-29",
       "date": "29. Dez 2026",
       "isoDate": "2026-12-29T12:43:51.000Z",
       "scope": "BUND",
@@ -130,7 +205,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-3-2026-12-29",
+      "id": "rss-bundesregierung-5-2026-12-29",
       "date": "29. Dez 2026",
       "isoDate": "2026-12-29T08:46:39.000Z",
       "scope": "BUND",
@@ -168,44 +243,6 @@
         }
       ],
       "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-4-2026-12-29",
-      "date": "29. Dez 2026",
-      "isoDate": "2026-12-29T07:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Vorteile für E-Autos werden ausgeweitet",
-      "summary": "Durch das Elektromobilitätsgesetz haben Nutzerinnen und Nutzer von E-Fahrzeugen Vorteile wie die Nutzung von Busspuren oder eigenen, gebührenfreien Parkplätzen. Die Bundesregierung will diese Möglichkeiten verlängern, teilweise entfristen und ausweiten.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/elektromobilitaetsgesetz-2448642"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-5-2026-12-29",
-      "date": "29. Dez 2026",
-      "isoDate": "2026-12-29T07:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Zuckergetränkesteuer soll Gesundheitssystem entlasten",
-      "summary": "Die Einführung einer Zuckergetränkesteuer ab 2028 soll den Zuckerkonsum und die dadurch verursachten Erkrankungen eindämmen. So sollen auch die Kosten im Gesundheitssystem sinken, was allen zugute kommt, die Beiträge zahlen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018"
-        }
-      ],
-      "origin": "bundesregierung"
     },
     {
       "id": "rss-bundestag-0-2026-12-28",
@@ -463,47 +500,23 @@
       "origin": "tagesschau"
     },
     {
-      "id": "ts-afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100",
+      "id": "rss-bundesrat-0-2026-12-21",
       "date": "21. Dez 2026",
-      "isoDate": "2026-12-21T16:53:50.528Z",
+      "isoDate": "2026-12-21T23:00:00.000Z",
       "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
+      "institution": "Bundesrat",
       "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "summary": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten.",
-      "parties": [
-        "AFD"
-      ],
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Führerscheinreform: Bundesrat stimmt Modernisierung der Fahrschulausbildung mit Maßgaben zu",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
+      "parties": [],
       "sources": [
         {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
+          "label": "Bundesrat",
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/42.html#top-42"
         }
       ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-pruefung-afd-verbot-debatte-100",
-      "date": "21. Dez 2026",
-      "isoDate": "2026-12-21T11:40:50.550Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "SPD für Kompromiss bei AfD-Verbotsprüfung",
-      "summary": "Die SPD beharrt auf einer Bund-Länder-Arbeitsgruppe - bringt nun aber eine Kompromisslösung ins Gespräch.",
-      "parties": [
-        "SPD",
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html"
-        }
-      ],
-      "origin": "tagesschau"
+      "origin": "bundesrat"
     },
     {
       "id": "rss-bundestag-6-2026-12-21",
@@ -528,25 +541,6 @@
       "origin": "bundestag"
     },
     {
-      "id": "ts-steuerreform-bundesregierung-100",
-      "date": "21. Dez 2026",
-      "isoDate": "2026-12-21T03:21:00.475Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Soziales",
-      "status": "Aktuell",
-      "title": "Warum die Steuerreform nicht vor Weihnachten kommt",
-      "summary": "Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
       "id": "rss-bundestag-7-2026-12-18",
       "date": "18. Dez 2026",
       "isoDate": "2026-12-18T12:40:00.000Z",
@@ -569,6 +563,46 @@
         }
       ],
       "origin": "bundestag"
+    },
+    {
+      "id": "rss-bundesrat-1-2026-12-17",
+      "date": "17. Dez 2026",
+      "isoDate": "2026-12-17T23:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesrat",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Spritpreisbremse, Pflegereform, EEG-Novelle und Umgang mit der AfD",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Bundesrat",
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
+        }
+      ],
+      "origin": "bundesrat"
+    },
+    {
+      "id": "rss-bundesrat-2-2026-12-17",
+      "date": "17. Dez 2026",
+      "isoDate": "2026-12-17T23:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesrat",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Bundesrat bringt Gesetzentwurf zu Vertrauenspersonen in familienrechtlichen Verfahren auf den Weg",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesrat",
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/20.html#top-20"
+        }
+      ],
+      "origin": "bundesrat"
     }
   ]
 }
