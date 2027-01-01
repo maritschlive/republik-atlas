@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T12:50:20.093Z",
-  "updatedAtLabel": "31. Dez 2026, 12:50 Uhr",
+  "updatedAt": "2027-01-01T13:20:52.453Z",
+  "updatedAtLabel": "1. Jan 2027, 13:20 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
       "label": "Tagesschau API",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     {
       "key": "bundestag",
@@ -29,47 +29,144 @@
   ],
   "items": [
     {
-      "id": "rss-bundesregierung-0-2026-12-31",
-      "date": "31. Dez 2026",
-      "isoDate": "2026-12-31T13:45:00.000Z",
+      "id": "rss-bundesregierung-0-2027-01-01",
+      "date": "1. Jan 2027",
+      "isoDate": "2027-01-01T12:43:51.000Z",
       "scope": "BUND",
       "institution": "Bundesregierung",
-      "category": "Wirtschaft",
+      "category": "Parlament",
       "status": "Mitteilung",
-      "title": "Weniger Bürokratie – mehr Energieeffizienz",
-      "summary": "Die Bundesregierung setzt die EU-Vorgaben für Energieeffizienz praxistauglich um. Mit einem neuen Gesetz sollen unnötige Auflagen und Berichtspflichten entfallen, wovon vor allem kleine und mittlere Unternehmen profitieren.",
+      "title": "Gegen missbräuchliche Preisaufschläge",
+      "summary": "Hohe Spritpreise im Zuge der Nahost-Krise belasten viele. Daher legt die Bundesregierung ab Januar 2027 befristet Höchstpreise für Benzin und Diesel fest. Das soll missbräuchliche Preisaufschläge an der Zapfsäule unterbinden.",
       "parties": [],
       "sources": [
         {
           "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/energieeffizienz-weniger-buerokratie-2444838"
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/spritpreisdeckel-beschlossen-2463468"
         }
       ],
       "origin": "bundesregierung"
     },
     {
-      "id": "rss-bundesregierung-1-2026-12-31",
-      "date": "31. Dez 2026",
-      "isoDate": "2026-12-31T10:06:50.000Z",
+      "id": "rss-bundesregierung-1-2027-01-01",
+      "date": "1. Jan 2027",
+      "isoDate": "2027-01-01T11:45:45.000Z",
       "scope": "BUND",
       "institution": "Bundesregierung",
-      "category": "Sicherheit",
+      "category": "Verwaltung",
       "status": "Mitteilung",
-      "title": "Was ist neu im Januar 2027?",
-      "summary": "Mehr Mindestlohn, weniger Stromkosten und neue digitale Angebote: Viele Neuerungen betreffen den Alltag der Menschen. Weitere Schwerpunkte sind Investitionen, eine gute Altersvorsorge, eine stabile Kranken- und Pflegeversicherung sowie die Stärkung der inneren Sicherheit.",
+      "title": "Wohnungsanmeldung künftig überall per Klick",
+      "summary": "Die An- oder Ummeldung einer Wohnung gehört zu den am häufigsten genutzten Verwaltungsleistungen in Deutschland. Bürgerinnen und Bürger können sie künftig digital von zuhause aus erledigen.",
       "parties": [],
       "sources": [
         {
           "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-wohnsitz-anmeldung-2459770"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-2-2027-01-01",
+      "date": "1. Jan 2027",
+      "isoDate": "2027-01-01T11:30:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Wohngeld bleibt verlässliche Hilfe",
+      "summary": "Das neue Wohngeldgesetz ist in Kraft getreten. Mit dem Gesetz werden Wohngeldbehörden entlastet und Antragsverfahren vereinfacht. Zunächst geplante Kürzungen werden nicht im vollen Umfang umgesetzt.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/neuordnung-wohngeld-2445796"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-3-2027-01-01",
+      "date": "1. Jan 2027",
+      "isoDate": "2027-01-01T11:30:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Vermittlung in Arbeit wird gestärkt",
+      "summary": "Die Arbeitsvermittlung wird moderner, Antragsverfahren werden digitaler. Die Bundesagentur für Arbeit erhält Instrumente, die den direkten Wechsel von Job zu Job erleichtern. Das Vorhaben der Bundesregierung wird seit Jahresbeginn schrittweise umgesetzt.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-arbeitsvermittlung-digital-2446664"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "ts-afd-superwahljahr-landtagswahlen-100",
+      "date": "1. Jan 2027",
+      "isoDate": "2027-01-01T11:25:19.652Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "Wie die AfD ihren Ost-Erfolg übertragen will",
+      "summary": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten.",
+      "parties": [
+        "AFD"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-4-2027-01-01",
+      "date": "1. Jan 2027",
+      "isoDate": "2027-01-01T11:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Klima & Energie",
+      "status": "Mitteilung",
+      "title": "Genug Energie für Deutschland, den Urlaub und die Tankstelle?",
+      "summary": "Eine funktionierende Wirtschaft und ein intakter Alltag der Bürgerinnen und Bürger – das hat für die Bundesregierung höchste Priorität. Gleichzeitig stellen sich mit Blick auf die Kraftstoffpreise und die Nachrichten im Alltag viele Fragen.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/fragen-antworten-energie-2425230"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "rss-bundesregierung-5-2027-01-01",
+      "date": "1. Jan 2027",
+      "isoDate": "2027-01-01T11:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Wirtschaft",
+      "status": "Mitteilung",
+      "title": "Das macht die Bundesregierung für Entlastungen bei den Energiepreisen",
+      "summary": "Die Bundesregierung entlastet alle Bürgerinnen und Bürger sowie die Wirtschaft spürbar bei den Energiepreisen – mit einer niedrigeren Stromsteuer, dem Industriestrompreis und niedrigeren Netzentgelten. Die wichtigsten Schritte im Überblick.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/senkung-energiepreise-haushalt-2358526"
         }
       ],
       "origin": "bundesregierung"
     },
     {
       "id": "ts-neujahrsansprache-merz-100",
-      "date": "30. Dez 2026",
-      "isoDate": "2026-12-30T23:00:35.675Z",
+      "date": "31. Dez 2026",
+      "isoDate": "2026-12-31T17:07:55.796Z",
       "scope": "BUND",
       "institution": "ARD Tagesschau (Inland)",
       "category": "Parlament",
@@ -105,25 +202,6 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-2-2026-12-30",
-      "date": "30. Dez 2026",
-      "isoDate": "2026-12-30T11:20:45.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Soziales",
-      "status": "Mitteilung",
-      "title": "Private Altersvorsorge wird attraktiver",
-      "summary": "Die private Altersvorsorge wird grundlegend reformiert. Sie bietet höhere Flexibilität und bessere Renditechancen – und löst die Riester-Rente ab. Welche Änderungen vorgesehen sind und was dies für Sparerinnen und Sparer bedeutet. Die Fragen und Antworten im Überblick.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
       "id": "ts-cdu-dilemma-ausbilck-2027-100",
       "date": "30. Dez 2026",
       "isoDate": "2026-12-30T09:23:36.138Z",
@@ -146,44 +224,6 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-3-2026-12-30",
-      "date": "30. Dez 2026",
-      "isoDate": "2026-12-30T07:30:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Umsetzung der EU-Entwaldungsverordnung",
-      "summary": "Bis zu 90 Prozent der weltweiten Entwaldung gehen auf Rodungen für die Landwirtschaft zurück. Die EU-Entwaldungsverordnung steuert dem entgegen. Nun ist die nationale Umsetzung in Kraft getreten.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/eu-entwaldungsverordnung-2449430"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-4-2026-12-29",
-      "date": "29. Dez 2026",
-      "isoDate": "2026-12-29T12:43:51.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Gegen missbräuchliche Preisaufschläge",
-      "summary": "Hohe Spritpreise im Zuge der Nahost-Krise belasten viele. Daher legt die Bundesregierung ab Januar 2027 befristet Höchstpreise für Benzin und Diesel fest. Das soll missbräuchliche Preisaufschläge an der Zapfsäule unterbinden.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/spritpreisdeckel-beschlossen-2463468"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
       "id": "ts-spd-wiese-geheime-kanzlerwahl-100",
       "date": "29. Dez 2026",
       "isoDate": "2026-12-29T12:03:54.966Z",
@@ -203,25 +243,6 @@
         }
       ],
       "origin": "tagesschau"
-    },
-    {
-      "id": "rss-bundesregierung-5-2026-12-29",
-      "date": "29. Dez 2026",
-      "isoDate": "2026-12-29T08:46:39.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "Jubiläum für Bulgarien und Rumänien",
-      "summary": "Bulgarien und Rumänien sind seit dem 1. Januar 2007 Teil der EU – und zeugen von einer erfolgreichen EU-Osterweiterung. Was hat sich in den letzten 20 Jahren geändert? Und wie steht es um die weiteren EU-Beitrittskandidaten? Antworten auf die wichtigsten Fragen.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/20-jahre-eu-bul-rou-2467602"
-        }
-      ],
-      "origin": "bundesregierung"
     },
     {
       "id": "ts-bsw-kujat-bundespraesident-100",
@@ -581,25 +602,6 @@
         {
           "label": "Bundesrat",
           "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
-        }
-      ],
-      "origin": "bundesrat"
-    },
-    {
-      "id": "rss-bundesrat-2-2026-12-17",
-      "date": "17. Dez 2026",
-      "isoDate": "2026-12-17T23:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesrat",
-      "category": "Parlament",
-      "status": "Mitteilung",
-      "title": "18.12.2026 | Bundesrat bringt Gesetzentwurf zu Vertrauenspersonen in familienrechtlichen Verfahren auf den Weg",
-      "summary": "Offizielle Mitteilung von Bundesrat.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesrat",
-          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/20.html#top-20"
         }
       ],
       "origin": "bundesrat"
