@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T13:20:52.453Z",
-  "updatedAtLabel": "1. Jan 2027, 13:20 Uhr",
+  "updatedAt": "2027-01-02T11:52:50.819Z",
+  "updatedAtLabel": "2. Jan 2027, 11:52 Uhr",
   "sourcesStatus": [
     {
       "key": "tagesschau",
       "label": "Tagesschau API",
       "ok": true,
-      "count": 12
+      "count": 9
     },
     {
       "key": "bundestag",
@@ -29,7 +29,47 @@
   ],
   "items": [
     {
-      "id": "rss-bundesregierung-0-2027-01-01",
+      "id": "rss-bundesregierung-0-2027-01-02",
+      "date": "2. Jan 2027",
+      "isoDate": "2027-01-02T07:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesregierung",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "Einfach und selbstbestimmt: Die digitale Brieftasche ist gestartet",
+      "summary": "Mit der digitalen Brieftasche d-you können persönliche Nachweise auf dem Handy gespeichert, verwaltet und genutzt werden. Seit dem 2. Januar steht die d-you allen Menschen in Deutschland als App zur Verfügung.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-brieftasche-2431500"
+        }
+      ],
+      "origin": "bundesregierung"
+    },
+    {
+      "id": "ts-csu-e-autos-100",
+      "date": "1. Jan 2027",
+      "isoDate": "2027-01-01T19:41:36.029Z",
+      "scope": "BUND",
+      "institution": "ARD Tagesschau (Inland)",
+      "category": "Parlament",
+      "status": "Aktuell",
+      "title": "CSU will nur E-Autos aus der EU fördern",
+      "summary": "Die CSU will die staatliche Förderung von E-Autos stärker am Produktionsstandort ausrichten.",
+      "parties": [
+        "CSU"
+      ],
+      "sources": [
+        {
+          "label": "Tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html"
+        }
+      ],
+      "origin": "tagesschau"
+    },
+    {
+      "id": "rss-bundesregierung-1-2027-01-01",
       "date": "1. Jan 2027",
       "isoDate": "2027-01-01T12:43:51.000Z",
       "scope": "BUND",
@@ -48,7 +88,7 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "rss-bundesregierung-1-2027-01-01",
+      "id": "rss-bundesregierung-2-2027-01-01",
       "date": "1. Jan 2027",
       "isoDate": "2027-01-01T11:45:45.000Z",
       "scope": "BUND",
@@ -67,7 +107,7 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "rss-bundesregierung-2-2027-01-01",
+      "id": "rss-bundesregierung-3-2027-01-01",
       "date": "1. Jan 2027",
       "isoDate": "2027-01-01T11:30:00.000Z",
       "scope": "BUND",
@@ -86,7 +126,7 @@
       "origin": "bundesregierung"
     },
     {
-      "id": "rss-bundesregierung-3-2027-01-01",
+      "id": "rss-bundesregierung-4-2027-01-01",
       "date": "1. Jan 2027",
       "isoDate": "2027-01-01T11:30:00.000Z",
       "scope": "BUND",
@@ -126,7 +166,7 @@
       "origin": "tagesschau"
     },
     {
-      "id": "rss-bundesregierung-4-2027-01-01",
+      "id": "rss-bundesregierung-5-2027-01-01",
       "date": "1. Jan 2027",
       "isoDate": "2027-01-01T11:00:00.000Z",
       "scope": "BUND",
@@ -140,25 +180,6 @@
         {
           "label": "Bundesregierung",
           "url": "https://www.bundesregierung.de/breg-de/aktuelles/fragen-antworten-energie-2425230"
-        }
-      ],
-      "origin": "bundesregierung"
-    },
-    {
-      "id": "rss-bundesregierung-5-2027-01-01",
-      "date": "1. Jan 2027",
-      "isoDate": "2027-01-01T11:00:00.000Z",
-      "scope": "BUND",
-      "institution": "Bundesregierung",
-      "category": "Wirtschaft",
-      "status": "Mitteilung",
-      "title": "Das macht die Bundesregierung für Entlastungen bei den Energiepreisen",
-      "summary": "Die Bundesregierung entlastet alle Bürgerinnen und Bürger sowie die Wirtschaft spürbar bei den Energiepreisen – mit einer niedrigeren Stromsteuer, dem Industriestrompreis und niedrigeren Netzentgelten. Die wichtigsten Schritte im Überblick.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Bundesregierung",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/senkung-energiepreise-haushalt-2358526"
         }
       ],
       "origin": "bundesregierung"
@@ -439,88 +460,6 @@
       "origin": "bundestag"
     },
     {
-      "id": "ts-bundesverfassungsgericht-elternunterhalt-100",
-      "date": "22. Dez 2026",
-      "isoDate": "2026-12-22T18:54:11.731Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Kommunen müssen weiter einspringen",
-      "summary": "Der Bund hatte 2020 ein Gesetz beschlossen, das Angehörige von Pflegebedürftigen finanziell entlastet.",
-      "parties": [],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-afd-verbotsverfahren-merz-kritik-100",
-      "date": "22. Dez 2026",
-      "isoDate": "2026-12-22T17:55:17.216Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Unverständnis nach Absage von Merz",
-      "summary": "Für sein \"Nein\" an eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens erntet Merz deutliche Kritik.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-afd-verbotsverfahren-merz-bund-laender-100",
-      "date": "22. Dez 2026",
-      "isoDate": "2026-12-22T16:39:52.753Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
-      "summary": "Kanzler Merz stellt sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte.",
-      "parties": [
-        "AFD"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
-      "id": "ts-afd-verbotsverfahren-reaktionen-merz-100",
-      "date": "22. Dez 2026",
-      "isoDate": "2026-12-22T09:14:24.833Z",
-      "scope": "BUND",
-      "institution": "ARD Tagesschau (Inland)",
-      "category": "Parlament",
-      "status": "Aktuell",
-      "title": "Merz stellt sich gegen Bund-Länder-Arbeitsgruppe",
-      "summary": "Damit stellt sich der Kanzler auch gegen das Votum von mehreren CDU-Ministerpräsidenten im Bundesrat.",
-      "parties": [
-        "CDU"
-      ],
-      "sources": [
-        {
-          "label": "Tagesschau.de",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
-        }
-      ],
-      "origin": "tagesschau"
-    },
-    {
       "id": "rss-bundesrat-0-2026-12-21",
       "date": "21. Dez 2026",
       "isoDate": "2026-12-21T23:00:00.000Z",
@@ -602,6 +541,63 @@
         {
           "label": "Bundesrat",
           "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
+        }
+      ],
+      "origin": "bundesrat"
+    },
+    {
+      "id": "rss-bundesrat-2-2026-12-17",
+      "date": "17. Dez 2026",
+      "isoDate": "2026-12-17T23:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesrat",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Bundesrat bringt Gesetzentwurf zu Vertrauenspersonen in familienrechtlichen Verfahren auf den Weg",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesrat",
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/20.html#top-20"
+        }
+      ],
+      "origin": "bundesrat"
+    },
+    {
+      "id": "rss-bundesrat-3-2026-12-17",
+      "date": "17. Dez 2026",
+      "isoDate": "2026-12-17T23:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesrat",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Bundesrat fordert Verbot von Pfefferpistolen für Privatpersonen",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesrat",
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/26.html#top-26"
+        }
+      ],
+      "origin": "bundesrat"
+    },
+    {
+      "id": "rss-bundesrat-4-2026-12-17",
+      "date": "17. Dez 2026",
+      "isoDate": "2026-12-17T23:00:00.000Z",
+      "scope": "BUND",
+      "institution": "Bundesrat",
+      "category": "Parlament",
+      "status": "Mitteilung",
+      "title": "18.12.2026 | Bundesrat billigt Pflegereform",
+      "summary": "Offizielle Mitteilung von Bundesrat.",
+      "parties": [],
+      "sources": [
+        {
+          "label": "Bundesrat",
+          "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/50.html#top-50"
         }
       ],
       "origin": "bundesrat"
